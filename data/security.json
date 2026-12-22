@@ -1,0 +1,62 @@
+{
+  "intro": "فعالیت در ارزیابی امنیت برنامه‌های تحت وب و گزارش مسئولانه آسیب‌پذیری‌ها از طریق پلتفرم‌های باگ‌بانتی. جزئیات فنی حساس و اطلاعاتی که مجوز انتشار عمومی ندارند در این رزومه منتشر نمی‌شوند.",
+  "platforms_label": "فعالیت در پلتفرم‌های باگ‌بانتی",
+  "platforms": [
+    "HackerOne",
+    "راورو"
+  ],
+  "findings": [
+    {
+      "title": "Host Header Injection → Open Redirect",
+      "organization": "دیوار · پلتفرم ستون",
+      "severity": "پایین",
+      "date": "خرداد ۱۴۰۵",
+      "description": "گزارش توسط تیم تریاژ تأیید شد و پاداش باگ‌بانتی پرداخت شد.",
+      "id": "host-header-open-redirect",
+      "title_en": "Host Header Injection → Open Redirect",
+      "organization_en": "Divar · Setoon Platform",
+      "severity_en": "Low",
+      "date_en": "Khordad 1405",
+      "description_en": "The report was validated by the triage team and a bug bounty reward was paid."
+    },
+    {
+      "title": "Stored XSS & Reflected XSS",
+      "organization": "بیت‌جاب",
+      "severity": "بالا",
+      "date": "مرداد ۱۴۰۴",
+      "description": "دو مورد آسیب‌پذیری در وب‌سایت اصلی و زیردامنه‌ها؛ تأیید و تقدیر تیم تریاژ.",
+      "id": "stored-reflected-xss",
+      "title_en": "Stored XSS & Reflected XSS",
+      "organization_en": "BitJob",
+      "severity_en": "High",
+      "date_en": "Mordad 1404",
+      "description_en": "Two issues affecting the main website and subdomains; validated and acknowledged by the triage team."
+    },
+    {
+      "title": "Exposure of Phone Numbers in Archived Pages",
+      "organization": "ایرانسل",
+      "severity": "پایین",
+      "date": "فروردین ۱۴۰۴",
+      "description": "افشای شماره‌های تلفن در صفحات آرشیوشده؛ تأیید و تقدیر تیم تریاژ.",
+      "id": "archived-phone-number-exposure",
+      "title_en": "Exposure of Phone Numbers in Archived Pages",
+      "organization_en": "Irancell",
+      "severity_en": "Low",
+      "date_en": "Farvardin 1404",
+      "description_en": "Exposure of phone numbers in archived pages; the report was validated and acknowledged."
+    },
+    {
+      "title": "2FA Bypass · Missing Server-side OTP Verification",
+      "organization": "ژاکت",
+      "severity": "بالا",
+      "date": "آذر ۱۴۰۳",
+      "description": "دور زدن تأیید دومرحله‌ای به‌دلیل اعتبارسنجی‌نشدن کد در سمت سرور؛ تأیید و تقدیر تیم تریاژ.",
+      "id": "two-factor-otp-bypass",
+      "title_en": "2FA Bypass · Missing Server-side OTP Verification",
+      "organization_en": "Zhaket",
+      "severity_en": "High",
+      "date_en": "Azar 1403",
+      "description_en": "A two-factor authentication bypass caused by missing server-side OTP verification; validated and acknowledged."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "فاروق الوندی | رزومه و نمونه‌کارها",
+  "description": "رزومه و نمونه‌کارهای فاروق الوندی؛ متخصص امنیت برنامه‌های تحت وب، توسعه‌دهنده نرم‌افزار و توسعه‌دهنده وردپرس.",
+  "topbar": {
+    "eyebrow": "رزومه آنلاین و نمونه‌کارها",
+    "title": "معرفی حرفه‌ای"
+  },
+  "availability": "آماده بررسی فرصت‌های همکاری",
+  "side_areas": [
+    "امنیت برنامه‌های تحت وب",
+    "توسعه نرم‌افزار",
+    "توسعه افزونه و قالب وردپرس"
+  ],
+  "hero_kicker": "سلام، من",
+  "copyright": "© ۲۰۲۶ فاروق الوندی",
+  "sections": {
+    "about": {
+      "kicker": "PROFILE",
+      "title": "درباره من"
+    },
+    "wordpress": {
+      "kicker": "WORDPRESS DEVELOPMENT",
+      "title": "توسعه تخصصی وردپرس"
+    },
+    "projects": {
+      "kicker": "SELECTED WORK",
+      "title": "پروژه‌های منتخب"
+    },
+    "security": {
+      "kicker": "SECURITY RESEARCH",
+      "title": "پژوهش و گزارش‌های امنیتی"
+    },
+    "experience": {
+      "kicker": "CAREER",
+      "title": "سوابق و فعالیت‌های حرفه‌ای"
+    },
+    "skills": {
+      "kicker": "TECHNICAL EXPERTISE",
+      "title": "مهارت‌های تخصصی"
+    },
+    "education": {
+      "kicker": "EDUCATION",
+      "title": "تحصیلات و دوره‌ها"
+    },
+    "other": {
+      "kicker": "MORE",
+      "title": "دستاوردها و فعالیت‌ها"
+    },
+    "contact": {
+      "kicker": "GET IN TOUCH",
+      "title": "ارتباط با من"
+    }
+  },
+  "contact": {
+    "title": "برای همکاری و فرصت‌های حرفه‌ای",
+    "text": "برای گفت‌وگو درباره پروژه‌های توسعه نرم‌افزار، امنیت برنامه‌های تحت وب یا فرصت‌های همکاری از راه‌های زیر در تماس باشیم.",
+    "email_label": "ارسال ایمیل ↗",
+    "github_label": "مشاهده GitHub ↗"
+  }
+}

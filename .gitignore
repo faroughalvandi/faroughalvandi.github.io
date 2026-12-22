@@ -1,0 +1,8 @@
+# Local admin secrets and editor backups
+.local-admin-password
+.local-backups/
+.env
+.env.*
+!worker/.dev.vars.example
+node_modules/
+*.tmp-*

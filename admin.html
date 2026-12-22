@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://raw.githubusercontent.com; connect-src 'self' https: http://127.0.0.1:8787 http://localhost:8787; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>مدیریت رزومه | فاروق الوندی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div class="login-wrap" id="loginView">
+  <form class="login-card" id="loginForm">
+    <div class="logo">FA<span>.</span></div>
+    <span class="eyebrow">PRIVATE WORKSPACE</span>
+    <h1>ورود به پنل مدیریت</h1>
+    <p>برای مدیریت محتوای سه رزومه تخصصی و اطلاعات سایت را مدیریت کنید.</p>
+    <label>رمز عبور مدیر<input id="password" type="password" required autocomplete="current-password" placeholder="رمز عبور"></label>
+    <details id="apiBox"><summary>آدرس سرویس (Worker)</summary>
+      <label><input id="apiInput" type="url" placeholder="https://your-worker.workers.dev" autocomplete="url"></label>
+    </details>
+    <button class="primary" type="submit">ورود به پنل <span>←</span></button>
+    <div class="notice" id="loginNotice" role="status" aria-live="polite"></div>
+    <a class="back" href="./portfolio.html">بازگشت به وب‌سایت ↗</a>
+  </form>
+</div>
+
+<div class="app" id="appView" hidden>
+  <aside class="sidebar">
+    <a class="brand" href="./portfolio.html">FA<span>.</span></a>
+    <div class="side-title">مدیریت محتوا</div>
+    <nav id="tabs" aria-label="بخش‌های محتوا"></nav>
+    <div class="side-bottom"><a href="./portfolio.html" target="_blank" rel="noopener">مشاهده وب‌سایت ↗</a><button id="logout" type="button">خروج از حساب</button></div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <div><span class="eyebrow">FAROUGH ALVANDI · ADMIN</span><h1 id="sectionTitle">فضای مدیریت</h1></div>
+      <div class="top-actions"><span class="connection" id="connection">● متصل</span><button class="outline" id="refresh" type="button">↻ بارگذاری مجدد</button></div>
+    </header>
+
+    <section class="editor-card" id="contentView">
+      <div class="editor-head"><div><h3 id="fileTitle"></h3><span id="fileMeta"></span></div><span class="saved-state" id="state" role="status" aria-live="polite">آماده ویرایش</span></div>
+      <div class="editor-tools"><span id="hint"></span><div><button class="outline" id="rawToggle" type="button">نمایش JSON خام</button><button class="outline danger-outline" id="clearSection" type="button">حذف محتوای این بخش</button><button class="primary save" id="save" type="button">ذخیره تغییرات در رایانه</button></div></div>
+      <div id="formRoot" class="form-root"></div>
+      <textarea id="raw" class="raw" spellcheck="false" dir="ltr" aria-label="JSON" hidden></textarea>
+      <div class="editor-foot"><span>پیش از ذخیره، ساختار و آدرس‌ها اعتبارسنجی می‌شوند.</span><span id="size"></span></div>
+    </section>
+
+    <section class="editor-card" id="mediaView" hidden>
+      <div class="editor-head"><div><h3>کتابخانه تصاویر</h3><span>تصاویر PNG/JPG/WebP به‌صورت خودکار بهینه و در مخزن GitHub ذخیره می‌شوند.</span></div><span class="saved-state" id="mediaState" role="status" aria-live="polite"></span></div>
+      <div id="mediaRoot" class="media-root"></div>
+    </section>
+
+    <div class="bottom-note"><b>نکته امنیتی</b><span>توکن GitHub و رمز مدیر هیچ‌جا در مرورگر یا مخزن عمومی ذخیره نمی‌شوند؛ نوشتن فقط از طریق Worker احراز هویت‌شده انجام می‌شود. تغییرات پس از ذخیره، معمولاً ظرف یک تا دو دقیقه روی سایت دیده می‌شوند.</span></div>
+    <footer>© 2026 Farough Alvandi · Private Admin Workspace</footer>
+  </main>
+</div>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box"><div class="modal-head"><h3 id="modalTitle">انتخاب تصویر</h3><button type="button" class="outline" id="modalClose">بستن ✕</button></div><div id="modalBody" class="media-root"></div></div>
+</div>
+<input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp" hidden>
+<script src="js/config.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

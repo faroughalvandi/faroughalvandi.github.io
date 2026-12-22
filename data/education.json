@@ -1,0 +1,17 @@
+{
+  "degree": "کارشناسی مهندسی کامپیوتر، گرایش نرم‌افزار",
+  "institution": "دانشگاه خلیج فارس، بوشهر",
+  "period": "مهر ۱۳۹۳ تا دی ۱۳۹۸",
+  "course": {
+    "title": "دوره توسعه وب با فریمورک Django",
+    "provider": "مؤسسه توسینسو",
+    "date": "فوریه ۲۰۲۴",
+    "url": "https://tosinso.com/files/get/c236024d-7f95-4709-b3ea-4dadc1becb80",
+    "title_en": "Web Development with Django",
+    "provider_en": "Tosinso Institute",
+    "date_en": "February 2024"
+  },
+  "degree_en": "University studies in Computer Engineering, Software Engineering",
+  "institution_en": "Persian Gulf University · Bushehr, Iran",
+  "period_en": "Oct 2014 – Jan 2020"
+}

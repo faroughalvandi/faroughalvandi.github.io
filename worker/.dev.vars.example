@@ -1,0 +1,4 @@
+# Local development only. Copy to .dev.vars and fill values locally.
+GITHUB_TOKEN=github_pat_REPLACE_ME
+ADMIN_PASSWORD=REPLACE_WITH_A_LONG_RANDOM_PASSWORD
+SESSION_SECRET=REPLACE_WITH_64_HEX_CHARACTERS

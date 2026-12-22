@@ -1,18 +1,200 @@
 [
   {
-    "id": "pmxvvfhht",
-    "title": "پروژه جدید",
-    "subtitle": "ندارد",
-    "category": "ندارد",
-    "status": "در حال توسعه",
-    "status_type": "progress",
-    "description": "",
+    "id": "buildingpro",
+    "title": "BuildingPro",
+    "subtitle": "سامانه جامع مدیریت ساختمان",
+    "category": "WordPress · PHP · JavaScript · MySQL",
+    "status": "نمونه‌کار در حال توسعه",
+    "status_type": "live",
+    "description": "سامانه‌ای ماژولار برای یکپارچه‌سازی مدیریت ساختمان، واحدها، ساکنان، امور مالی، قراردادها و خدمات. این محصول با افزونه اختصاصی وردپرس و پورتال‌های کاربری مستقل طراحی و توسعه داده می‌شود.",
     "url": "",
     "images": [
-      "assets/images/projects/pic3-mxvvgfhb.webp"
+      "assets/images/projects/buildingpro-dashboard.webp",
+      "assets/images/projects/buildingpro-portal.webp"
     ],
     "visual": "",
-    "details": [],
-    "tags": []
+    "details": [
+      {
+        "title": "مدیریت ساختمان",
+        "text": "ساختمان‌ها، واحدها، ساکنان، مالکان، نمایندگان و تاریخچه سکونت"
+      },
+      {
+        "title": "مدیریت مالی",
+        "text": "دوره‌های شارژ، هزینه‌ها، پرداخت‌های کامل و جزئی، بدهی‌ها و گزارش‌ها"
+      },
+      {
+        "title": "قرارداد و عملیات",
+        "text": "مدیریت پیمانکاران، قراردادها، دارایی‌ها، امکانات و درخواست‌ها"
+      },
+      {
+        "title": "پورتال چندنقشی",
+        "text": "پنل مستقل مالک، نماینده مالک، ساکن و پیمانکار با کنترل دسترسی"
+      }
+    ],
+    "tags": [
+      "Custom WordPress Plugin",
+      "Modular Architecture",
+      "Multi-role Portal",
+      "Financial Workflows"
+    ],
+    "title_en": "BuildingPro",
+    "subtitle_en": "Building Management Platform",
+    "category_en": "WordPress · PHP · JavaScript · MySQL",
+    "status_en": "In Development",
+    "description_en": "A modular building-management platform built around a custom WordPress plugin and dedicated user portals. It brings building operations, units, residents, financial workflows, contracts and services into one system.",
+    "details_en": [
+      {
+        "title": "Building Operations",
+        "text": "Buildings, units, residents, owners, representatives and occupancy history."
+      },
+      {
+        "title": "Financial Management",
+        "text": "Charge periods, expenses, full and partial payments, outstanding balances and reports."
+      },
+      {
+        "title": "Contracts & Operations",
+        "text": "Contractors, contracts, assets, facilities and service requests."
+      },
+      {
+        "title": "Multi-role Portals",
+        "text": "Dedicated portals for owners, representatives, residents and contractors with role-based access control."
+      }
+    ],
+    "tags_en": [
+      "Custom WordPress Plugin",
+      "Modular Architecture",
+      "Multi-role Portal",
+      "Financial Workflows"
+    ]
+  },
+  {
+    "id": "rentalpro",
+    "title": "RentalPro",
+    "subtitle": "بازارگاه جامع اجاره تجهیزات و ابزار ساختمانی",
+    "category": "WordPress · PHP · JavaScript · MySQL",
+    "status": "در حال طراحی و توسعه",
+    "status_type": "progress",
+    "description": "پلتفرم چندنقشی برای ارتباط میان شرکت‌های اجاره تجهیزات، مالکان حقیقی و متقاضیان اجاره؛ با تمرکز بر مدیریت چرخه کامل عرضه، رزرو، قرارداد، تحویل، بازگشت و تسویه تجهیزات.",
+    "url": "",
+    "images": [],
+    "visual": "rental",
+    "details": [
+      {
+        "title": "مدیریت مرکزی",
+        "text": "مدیریت کاربران و شرکت‌ها، احراز هویت، تأیید تجهیزات، آگهی‌ها، رزروها، قراردادها، کمیسیون و تسویه"
+      },
+      {
+        "title": "پنل مالک حقیقی",
+        "text": "ثبت تجهیزات، قیمت و ودیعه، محدوده خدمات، تقویم دسترس‌پذیری، درخواست رزرو، درآمد و تعمیرات"
+      },
+      {
+        "title": "پنل شرکت‌ها",
+        "text": "پروفایل شرکت، کاربران و کارکنان با سطح دسترسی، ناوگان تجهیزات، شعب و محدوده‌ها، رزروها، قراردادها و گزارش عملکرد"
+      },
+      {
+        "title": "پنل متقاضی اجاره",
+        "text": "جست‌وجو و فیلتر تجهیزات، مشاهده شرایط، ثبت رزرو، پیگیری درخواست و مدیریت سوابق اجاره"
+      },
+      {
+        "title": "رزرو و قرارداد",
+        "text": "تقویم موجودی، جلوگیری از رزرو هم‌زمان، مدت اجاره، ودیعه، تحویل و بازگشت تجهیزات"
+      }
+    ],
+    "tags": [
+      "Multi-vendor Marketplace",
+      "Equipment Inventory",
+      "Booking & Contracts",
+      "Company & Owner Portals"
+    ],
+    "title_en": "RentalPro",
+    "subtitle_en": "Construction Equipment Rental Marketplace",
+    "category_en": "WordPress · PHP · JavaScript · MySQL",
+    "status_en": "In Design & Development",
+    "description_en": "A multi-role marketplace connecting equipment rental companies, individual owners and renters. The platform is designed around the full rental lifecycle, including listings, availability, booking requests, contracts, delivery, returns and settlements.",
+    "details_en": [
+      {
+        "title": "Central Administration",
+        "text": "User and company management, verification, listing approval, bookings, contracts, commissions and settlements."
+      },
+      {
+        "title": "Individual Owner Portal",
+        "text": "Equipment listings, pricing, deposits, service areas, availability calendars, booking requests, income and maintenance."
+      },
+      {
+        "title": "Company Portal",
+        "text": "Company profiles, staff and permissions, equipment fleets, branches, service areas, bookings and performance reports."
+      },
+      {
+        "title": "Renter Portal",
+        "text": "Equipment search and filters, rental terms, booking requests, request tracking and rental history."
+      },
+      {
+        "title": "Booking & Contracts",
+        "text": "Availability calendars, conflict prevention, rental periods, deposits, delivery and return workflows."
+      }
+    ],
+    "tags_en": [
+      "Multi-vendor Marketplace",
+      "Equipment Inventory",
+      "Booking & Contracts",
+      "Company & Owner Portals"
+    ]
+  },
+  {
+    "id": "ajil",
+    "title": "Ajil & Khoshkbar",
+    "subtitle": "فروشگاه اینترنتی آجیل و خشکبار",
+    "category": "Python · Django · PostgreSQL · HTML · CSS · JavaScript",
+    "status": "پیاده‌سازی‌شده",
+    "status_type": "live",
+    "description": "فروشگاه اینترنتی فارسی و راست‌چین با Django، شامل ساختار دسته‌بندی محصولات، صفحات فروشگاهی و امکانات پایه مدیریت فروشگاه.",
+    "url": "https://ajil-khoshkbar.onrender.com/",
+    "images": [],
+    "visual": "ajil",
+    "details": [
+      {
+        "title": "فروشگاه",
+        "text": "نمایش محصولات، دسته‌بندی‌ها و جزئیات محصول"
+      },
+      {
+        "title": "مدیریت",
+        "text": "مدیریت محصولات و محتوای فروشگاه از پنل Django"
+      },
+      {
+        "title": "زیرساخت",
+        "text": "استفاده از PostgreSQL و طراحی رابط فارسی و واکنش‌گرا"
+      }
+    ],
+    "tags": [
+      "Django",
+      "PostgreSQL",
+      "Python",
+      "RTL UI"
+    ],
+    "title_en": "Django Nuts & Dried Fruits Store",
+    "subtitle_en": "Online Nuts & Dried Fruits Store",
+    "category_en": "Python · Django · PostgreSQL · HTML · CSS · JavaScript",
+    "status_en": "Implemented",
+    "description_en": "A Persian-language, RTL e-commerce website developed with Django, including product categories, product detail pages and core store-management features.",
+    "details_en": [
+      {
+        "title": "Storefront",
+        "text": "Product listings, categories and product detail pages."
+      },
+      {
+        "title": "Administration",
+        "text": "Product and storefront content management through Django Admin."
+      },
+      {
+        "title": "Infrastructure",
+        "text": "PostgreSQL database and a responsive Persian RTL interface."
+      }
+    ],
+    "tags_en": [
+      "Django",
+      "PostgreSQL",
+      "Python",
+      "RTL UI"
+    ]
   }
 ]

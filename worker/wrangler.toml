@@ -1,0 +1,11 @@
+name = "farough-portfolio-admin"
+main = "src/index.js"
+compatibility_date = "2026-12-18"
+workers_dev = true
+
+[vars]
+APP_ENV = "production"
+ALLOWED_ORIGIN = "https://faroughalvandi.github.io"
+
+# Secrets must be added with `npx wrangler secret put SECRET_NAME`.
+# Never put GitHub tokens, OAuth secrets, or session keys in this file.

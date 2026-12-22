@@ -1,0 +1,14 @@
+{
+  "name": "farough-alvandi-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual professional portfolio and role-targeted resumes",
+  "scripts": {
+    "start": "node server.js",
+    "syntax": "node --check server.js && node --check js/admin.js && node --check js/portfolio-data.js && node --check js/seo-meta.js && node --check js/main.js && node --check resumes/resume.js && node --check worker/src/index.js && node --check scripts/generate-seo-files.js && node --check scripts/seo-audit.js && node --check scripts/validate-content.js",
+    "validate": "node scripts/validate-content.js",
+    "seo:audit": "node scripts/seo-audit.js",
+    "seo:generate": "node scripts/generate-seo-files.js",
+    "check": "npm run syntax && npm run seo:generate && npm run validate && npm run seo:audit"
+  }
+}

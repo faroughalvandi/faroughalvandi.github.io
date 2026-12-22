@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://faroughalvandi.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://faroughalvandi.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faroughalvandi.github.io/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faroughalvandi.github.io/"/>
+  </url>
+  <url>
+    <loc>https://faroughalvandi.github.io/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://faroughalvandi.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faroughalvandi.github.io/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faroughalvandi.github.io/"/>
+  </url>
+  <url>
+    <loc>https://faroughalvandi.github.io/portfolio.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://faroughalvandi.github.io/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faroughalvandi.github.io/portfolio.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faroughalvandi.github.io/portfolio.html"/>
+  </url>
+  <url>
+    <loc>https://faroughalvandi.github.io/portfolio.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://faroughalvandi.github.io/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faroughalvandi.github.io/portfolio.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faroughalvandi.github.io/portfolio.html"/>
+  </url>
+  <url>
+    <loc>https://faroughalvandi.github.io/resumes/view.html?profile=developer&amp;lang=fa</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://faroughalvandi.github.io/resumes/view.html?profile=developer&amp;lang=fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faroughalvandi.github.io/resumes/view.html?profile=developer&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faroughalvandi.github.io/resumes/view.html?profile=developer&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://faroughalvandi.github.io/resumes/view.html?profile=developer&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://faroughalvandi.github.io/resumes/view.html?profile=developer&amp;lang=fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faroughalvandi.github.io/resumes/view.html?profile=developer&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faroughalvandi.github.io/resumes/view.html?profile=developer&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://faroughalvandi.github.io/resumes/view.html?profile=security&amp;lang=fa</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://faroughalvandi.github.io/resumes/view.html?profile=security&amp;lang=fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faroughalvandi.github.io/resumes/view.html?profile=security&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faroughalvandi.github.io/resumes/view.html?profile=security&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://faroughalvandi.github.io/resumes/view.html?profile=security&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://faroughalvandi.github.io/resumes/view.html?profile=security&amp;lang=fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faroughalvandi.github.io/resumes/view.html?profile=security&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faroughalvandi.github.io/resumes/view.html?profile=security&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://faroughalvandi.github.io/resumes/view.html?profile=hybrid&amp;lang=fa</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://faroughalvandi.github.io/resumes/view.html?profile=hybrid&amp;lang=fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faroughalvandi.github.io/resumes/view.html?profile=hybrid&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faroughalvandi.github.io/resumes/view.html?profile=hybrid&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://faroughalvandi.github.io/resumes/view.html?profile=hybrid&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://faroughalvandi.github.io/resumes/view.html?profile=hybrid&amp;lang=fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faroughalvandi.github.io/resumes/view.html?profile=hybrid&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faroughalvandi.github.io/resumes/view.html?profile=hybrid&amp;lang=en"/>
+  </url>
+</urlset>

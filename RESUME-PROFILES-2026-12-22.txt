@@ -1,0 +1,31 @@
+RESUME PROFILE SELECTOR UPDATE
+
+The portfolio now provides three targeted resume profiles in Persian and English:
+1. Web Developer & WordPress Engineer
+2. Web Application Penetration Tester
+3. Software Developer & Security Researcher
+
+Entry point: resumes/index.html
+Each profile opens a dedicated, language-aware resume page at resumes/view.html.
+The resume page includes language switching and a Print / Save as PDF button.
+
+For PDF: click Print / Save as PDF and select Save as PDF in the browser print dialog.
+Recommended print settings: A4, scale 100%, enable background graphics for the accent colors.
+
+Home-page entry points:
+- Sidebar: Resume profiles
+- Hero action: Choose a targeted resume
+- Top navigation: Choose resume
+
+The homepage's original RTL/LTR and profile layout have not been reworked. Resume page direction is RTL for Persian and LTR for English; the profile rail is on the right in Persian and the left in English.
+
+Content policy:
+- Development work is described as independent/project-based, not as formal employment.
+- Education is described as university studies; no completed bachelor's degree is claimed.
+- No English proficiency level is invented.
+- Security reports are summarized without publishing exploit steps or sensitive technical details.
+
+
+## اتصال داده رزومه به پنل مدیریت
+
+از این نسخه، منبع داده سه رزومه `data/resumes.json` است و صفحه اصلی (`index.html`) مستقیماً به `resumes/index.html` هدایت می‌شود. پنل مدیریت در `admin.html` تب «سه رزومه تخصصی فارسی و انگلیسی» را به‌صورت JSON editor مدیریت می‌کند. `server.js` API محلی احراز هویت‌شده را برای ذخیره، بازخوانی، نسخه پشتیبان و کتابخانه تصاویر فراهم می‌کند.

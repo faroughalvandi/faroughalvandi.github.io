@@ -1,4 +1,20 @@
-document.getElementById('printBtn')?.addEventListener('click', () => window.print());
+document.getElementById('printBtn')?.addEventListener('click', async () => {
+  const button = document.getElementById('printBtn');
+  if (button) { button.disabled = true; button.setAttribute('aria-busy', 'true'); }
+  try {
+    if (document.fonts?.ready) await document.fonts.ready;
+    const images = [...document.querySelectorAll('.print-profile-header img, .project-gallery img, .profile-photo img')];
+    await Promise.all(images.map(img => img.complete ? Promise.resolve() : new Promise(resolve => {
+      img.addEventListener('load', resolve, { once: true });
+      img.addEventListener('error', resolve, { once: true });
+      setTimeout(resolve, 4000);
+    })));
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    window.print();
+  } finally {
+    if (button) { button.disabled = false; button.removeAttribute('aria-busy'); }
+  }
+});
 
 // Smooth anchor navigation with a small active-state cue.
 const navLinks = [...document.querySelectorAll('.topbar nav a')];

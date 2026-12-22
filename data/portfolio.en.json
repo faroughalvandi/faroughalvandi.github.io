@@ -1,0 +1,245 @@
+{
+  "site": {
+    "title": "Professional Portfolio",
+    "description": "Portfolio of Farough Alvandi — Web Developer, WordPress Engineer and Web Application Security Researcher.",
+    "topbar": {
+      "eyebrow": "ONLINE PORTFOLIO & SELECTED WORK",
+      "title": "Professional Overview"
+    },
+    "availability": "Open to professional opportunities",
+    "side_areas": [
+      "Web Application Security",
+      "Software Development",
+      "WordPress Plugin & Theme Engineering"
+    ],
+    "hero_kicker": "HELLO, I AM",
+    "copyright": "© 2026 Farough Alvandi",
+    "sections": {
+      "about": {
+        "kicker": "PROFILE",
+        "title": "About Me"
+      },
+      "wordpress": {
+        "kicker": "WORDPRESS ENGINEERING",
+        "title": "WordPress Development"
+      },
+      "projects": {
+        "kicker": "SELECTED WORK",
+        "title": "Selected Projects"
+      },
+      "security": {
+        "kicker": "SECURITY RESEARCH",
+        "title": "Security Research & Findings"
+      },
+      "experience": {
+        "kicker": "CAREER",
+        "title": "Professional Experience"
+      },
+      "skills": {
+        "kicker": "TECHNICAL EXPERTISE",
+        "title": "Technical Skills"
+      },
+      "education": {
+        "kicker": "EDUCATION",
+        "title": "Education & Training"
+      },
+      "other": {
+        "kicker": "MORE",
+        "title": "Achievements & Activities"
+      },
+      "contact": {
+        "kicker": "GET IN TOUCH",
+        "title": "Contact"
+      }
+    },
+    "contact": {
+      "title": "Let’s discuss a project or opportunity",
+      "text": "For conversations about software development, web application security or professional collaboration, feel free to reach out.",
+      "email_label": "Send an email ↗",
+      "github_label": "View GitHub ↗"
+    }
+  },
+  "profile": {
+    "name_fa": "Farough Alvandi",
+    "name_en": "Farough Alvandi",
+    "headline": "Web Application Security Specialist · Web Developer · WordPress Engineer",
+    "tagline": "Building practical software products, developing custom web systems and assessing the security of web applications.",
+    "roles": [
+      {
+        "fa": "Web Application Security",
+        "en": "Security Research & Bug Bounty"
+      },
+      {
+        "fa": "Web Application Development",
+        "en": "Custom Software & Web Systems"
+      },
+      {
+        "fa": "WordPress Engineering",
+        "en": "Custom Plugins & Themes"
+      }
+    ],
+    "about": [
+      "I work across web application security and software development. My focus includes assessing web applications, identifying and responsibly reporting vulnerabilities, building web-based systems, and developing custom WordPress plugins and themes.",
+      "In software projects, I value modular architecture, maintainable code, administration dashboards, multi-role portals and practical operational workflows. My goal is to build reliable solutions that address real user and business needs."
+    ]
+  },
+  "wordpress": [
+    {
+      "id": "wordpress-plugin",
+      "title": "Custom Plugin Development",
+      "text": "Design and development of modular WordPress plugins, dedicated administration panels, roles and capabilities, custom database tables, REST API integrations and complex business workflows.",
+      "bullets": [
+        "Plugin Architecture & Modular Design",
+        "Custom Admin Panels & Database",
+        "Roles, Capabilities & REST API"
+      ]
+    },
+    {
+      "id": "wordpress-theme",
+      "title": "Custom Theme Development",
+      "text": "Development of responsive custom WordPress themes, dynamic page templates, RTL interfaces and seamless integration with purpose-built plugins.",
+      "bullets": [
+        "Custom Theme Development",
+        "Responsive UI & RTL",
+        "Dynamic Templates & Integration"
+      ]
+    },
+    {
+      "id": "web-portals",
+      "title": "Custom Web Systems & Portals",
+      "text": "Development of user-facing portals outside the default WordPress dashboard, multi-role systems and operational interfaces for businesses.",
+      "bullets": [
+        "Multi-role User Portals",
+        "Workflow & Access Control",
+        "Business Management Systems"
+      ]
+    }
+  ],
+  "security": {
+    "intro": "I assess web application security and responsibly report vulnerabilities through authorized bug bounty programs. Sensitive technical details and information not approved for public disclosure are intentionally omitted.",
+    "platforms_label": "Bug bounty platforms",
+    "platforms": [
+      "HackerOne",
+      "Ravro"
+    ],
+    "findings": [
+      {
+        "id": "host-header-open-redirect",
+        "title": "Host Header Injection → Open Redirect",
+        "organization": "Divar · Setoon Platform",
+        "severity": "Low",
+        "date": "Khordad 1405",
+        "description": "Validated by the triage team; a bug bounty reward was paid."
+      },
+      {
+        "id": "stored-reflected-xss",
+        "title": "Stored XSS & Reflected XSS",
+        "organization": "BitJob",
+        "severity": "High",
+        "date": "Mordad 1404",
+        "description": "Two issues affecting the main website and subdomains; validated and acknowledged by the triage team."
+      },
+      {
+        "id": "archived-phone-number-exposure",
+        "title": "Exposure of Phone Numbers in Archived Pages",
+        "organization": "Irancell",
+        "severity": "Low",
+        "date": "Farvardin 1404",
+        "description": "Exposure of phone numbers in archived pages; the report was validated and acknowledged."
+      },
+      {
+        "id": "two-factor-otp-bypass",
+        "title": "2FA Bypass · Missing Server-side OTP Verification",
+        "organization": "Zhaket",
+        "severity": "High",
+        "date": "Azar 1403",
+        "description": "A two-factor authentication bypass caused by missing server-side OTP verification; validated and acknowledged."
+      }
+    ]
+  },
+  "experience": [
+    {
+      "id": "web-security-researcher",
+      "title": "Independent Web Security Researcher & Bug Bounty Hunter",
+      "period": "Since February 2024",
+      "description": "Conducts authorized web application security assessments through bug bounty programs, focusing on business logic, access control, authentication and application security."
+    },
+    {
+      "id": "web-wordpress-developer",
+      "title": "Independent Web & WordPress Developer",
+      "period": "Independent / Project-Based Work",
+      "description": "Designs and develops custom WordPress plugins, dedicated themes, web applications, administration dashboards and multi-role user portals."
+    }
+  ],
+  "skills": [
+    {
+      "id": "web-security",
+      "category": "Web Application Security"
+    },
+    {
+      "id": "wordpress-engineering",
+      "category": "WordPress Engineering"
+    },
+    {
+      "id": "web-development",
+      "category": "Web Development"
+    },
+    {
+      "id": "data-infrastructure",
+      "category": "Databases & Infrastructure"
+    }
+  ],
+  "education": {
+    "degree": "University studies in Computer Engineering, Software Engineering",
+    "institution": "Persian Gulf University · Bushehr, Iran",
+    "period": "Oct 2014 – Jan 2020",
+    "course": {
+      "title": "Web Development with Django",
+      "provider": "Tosinso Institute",
+      "date": "February 2024",
+      "url": "https://tosinso.com/files/get/c236024d-7f95-4709-b3ea-4dadc1becb80"
+    }
+  },
+  "other": [
+    {
+      "id": "achievements",
+      "title": "Achievements",
+      "text": "Earned bug bounty rewards through international platforms (March 2025) and local platforms (December 2024)."
+    },
+    {
+      "id": "volunteering",
+      "title": "Volunteer Experience",
+      "text": "Collaborated with the Computer Emergency Response Team (CERT/APA) at Persian Gulf University (July 2021)."
+    },
+    {
+      "id": "interests",
+      "title": "Professional Interests",
+      "text": "Web application security, software engineering, system architecture, WordPress development and networking."
+    }
+  ],
+  "ui": {
+    "contactHeading": "Contact Information",
+    "areasHeading": "Professional Areas",
+    "resumesTitle": "Targeted Resumes",
+    "resumeLink": "Choose a Resume & Print PDF ↗",
+    "printButton": "Print Portfolio ↗",
+    "nav": [
+      "Resume Profiles",
+      "About",
+      "Experience",
+      "Projects",
+      "Skills",
+      "Contact"
+    ],
+    "heroActions": [
+      "Choose a Role-focused Resume",
+      "View Projects",
+      "Contact"
+    ],
+    "viewProject": "View Project ↗",
+    "viewCertificate": "View Certificate ↗",
+    "backToTop": "Back to top ↑",
+    "printKicker": "PORTFOLIO · PROFESSIONAL PROFILE",
+    "contactAria": "Main navigation"
+  }
+}

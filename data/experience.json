@@ -1,0 +1,28 @@
+[
+  {
+    "title": "پژوهشگر امنیت وب و باگ‌هانتر مستقل",
+    "period": "بهمن ۱۴۰۲ تا اکنون",
+    "description": "شناسایی، بررسی و گزارش آسیب‌پذیری در وب‌سایت‌ها و سرویس‌های داخلی و خارجی از طریق برنامه‌های باگ‌بانتی؛ تمرکز بر منطق کسب‌وکار، کنترل دسترسی، احراز هویت و امنیت برنامه‌های وب.",
+    "id": "web-security-researcher",
+    "title_en": "Independent Web Security Researcher & Bug Bounty Hunter",
+    "period_en": "Since Feb 2024",
+    "description_en": "Conducts authorized web application security assessments through bug bounty programs, focusing on business logic, access control, authentication and application security.",
+    "resume_profiles": [
+      "security",
+      "hybrid"
+    ]
+  },
+  {
+    "title": "توسعه‌دهنده وب و وردپرس",
+    "period": "فعالیت پروژه‌ای و مستقل",
+    "description": "طراحی و توسعه فروشگاه اینترنتی و سامانه‌های اختصاصی، توسعه افزونه‌های ماژولار وردپرس، پنل‌های مدیریتی و پورتال‌های چندنقشی.",
+    "id": "web-wordpress-developer",
+    "title_en": "Independent Web & WordPress Developer",
+    "period_en": "Independent / Project-Based Work",
+    "description_en": "Designs and develops custom WordPress plugins, dedicated themes, web applications, administrative dashboards and multi-role user portals.",
+    "resume_profiles": [
+      "developer",
+      "hybrid"
+    ]
+  }
+]

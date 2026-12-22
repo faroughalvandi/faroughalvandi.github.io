@@ -3,16 +3,27 @@
   "name_en": "Farough Alvandi",
   "headline": "متخصص امنیت برنامه‌های تحت وب، توسعه‌دهنده نرم‌افزار و توسعه‌دهنده وردپرس",
   "roles": [
-    "متخصص امنیت برنامه‌های تحت وب | پژوهشگر امنیت",
-    "توسعه‌دهنده برنامه‌های تحت وب",
-    "توسعه‌دهنده وردپرس؛ افزونه و قالب اختصاصی"
+    {
+      "fa": "متخصص امنیت برنامه‌های تحت وب",
+      "en": "Web Application Security"
+    },
+    {
+      "fa": "توسعه‌دهنده برنامه‌های تحت وب",
+      "en": "Web Application Development"
+    },
+    {
+      "fa": "توسعه‌دهنده وردپرس؛ افزونه و قالب اختصاصی",
+      "en": "WordPress Engineering"
+    }
   ],
   "email": "faroughalvandi@gmail.com",
   "phone": "+989186543373",
   "github": "https://github.com/faroughalvandi",
-  "about": "در حوزه امنیت برنامه‌های تحت وب و توسعه نرم‌افزار فعالیت می‌کنم. تمرکز من بر ارزیابی امنیت وب‌اپلیکیشن‌ها، شناسایی آسیب‌پذیری‌ها، طراحی و توسعه سامانه‌های تحت وب و ساخت افزونه‌ها و قالب‌های اختصاصی وردپرس است. به معماری ماژولار، پنل‌های مدیریتی و پورتال‌های چندنقشی، طراحی تجربه کاربری و پیاده‌سازی قابلیت‌های کاربردی علاقه‌مندم.",
+  "about": [
+    "در حوزه امنیت برنامه‌های تحت وب و توسعه نرم‌افزار فعالیت می‌کنم. تمرکز من بر ارزیابی امنیت وب‌اپلیکیشن‌ها، شناسایی آسیب‌پذیری‌ها، طراحی و توسعه سامانه‌های تحت وب و ساخت افزونه‌ها و قالب‌های اختصاصی وردپرس است. به معماری ماژولار، پنل‌های مدیریتی و پورتال‌های چندنقشی، طراحی تجربه کاربری و پیاده‌سازی قابلیت‌های کاربردی علاقه‌مندم."
+  ],
   "education": {
-    "degree": "کارشناسی مهندسی کامپیوتر، گرایش نرم‌افزار",
+    "degree": "تحصیلات دانشگاهی در مهندسی کامپیوتر، گرایش نرم‌افزار",
     "institution": "دانشگاه خلیج فارس، بوشهر",
     "period": "مهر ۱۳۹۳ تا دی ۱۳۹۸"
   },
@@ -21,5 +32,12 @@
     "provider": "مؤسسه توسینسو",
     "date": "فوریه ۲۰۲۴",
     "url": "https://tosinso.com/files/get/c236024d-7f95-4709-b3ea-4dadc1becb80"
-  }
+  },
+  "photo": "assets/images/profile/farough-alvandi-profile.jpg",
+  "headline_en": "Web Application Security Specialist · Web Developer · WordPress Engineer",
+  "tagline_en": "Building practical software products, developing custom web systems and assessing the security of web applications.",
+  "about_en": [
+    "I work across web application security and software development. My focus includes assessing web applications, identifying and responsibly reporting vulnerabilities, building web-based systems, and developing custom WordPress plugins and themes.",
+    "In software projects, I value modular architecture, maintainable code, administration dashboards, multi-role portals and practical operational workflows. My goal is to build reliable solutions that address real user and business needs."
+  ]
 }

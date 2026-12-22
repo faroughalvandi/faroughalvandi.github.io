@@ -1,0 +1,56 @@
+[
+  {
+    "icon": "⌘",
+    "title": "توسعه افزونه اختصاصی",
+    "text": "طراحی افزونه‌های ماژولار، پنل‌های مدیریتی اختصاصی، نقش‌ها و سطوح دسترسی، جداول اختصاصی دیتابیس، اتصال به REST API و توسعه گردش‌کارهای پیچیده.",
+    "bullets": [
+      "Plugin Architecture & Modular Design",
+      "Custom Admin Panels & Database",
+      "Roles, Capabilities & REST API"
+    ],
+    "id": "wordpress-plugin",
+    "title_en": "Custom Plugin Development",
+    "text_en": "Design and development of modular WordPress plugins, dedicated administration panels, roles and capabilities, custom database tables, REST API integrations and complex business workflows.",
+    "bullets_en": [
+      "Plugin Architecture & Modular Design",
+      "Custom Admin Panels & Database",
+      "Roles, Capabilities & REST API"
+    ]
+  },
+  {
+    "icon": "▧",
+    "title": "توسعه قالب اختصاصی",
+    "text": "طراحی و پیاده‌سازی قالب‌های اختصاصی و واکنش‌گرا، صفحات داینامیک، رابط‌های فارسی و RTL و هماهنگی قالب با افزونه‌های اختصاصی.",
+    "bullets": [
+      "Custom Theme Development",
+      "Responsive UI & RTL",
+      "Dynamic Templates & Integration"
+    ],
+    "id": "wordpress-theme",
+    "title_en": "Custom Theme Development",
+    "text_en": "Development of responsive custom WordPress themes, dynamic page templates, RTL interfaces and seamless integration with purpose-built plugins.",
+    "bullets_en": [
+      "Custom Theme Development",
+      "Responsive UI & RTL",
+      "Dynamic Templates & Integration"
+    ]
+  },
+  {
+    "icon": "◎",
+    "title": "سامانه‌ها و پورتال‌های اختصاصی",
+    "text": "توسعه پورتال‌های کاربری خارج از محیط پیش‌فرض مدیریت وردپرس، سیستم‌های چندنقشی و پنل‌های عملیاتی برای کسب‌وکارها.",
+    "bullets": [
+      "Multi-role User Portals",
+      "Workflow & Access Control",
+      "Business Management Systems"
+    ],
+    "id": "web-portals",
+    "title_en": "Custom Web Systems & Portals",
+    "text_en": "Development of user-facing portals outside the default WordPress dashboard, multi-role systems and operational interfaces for businesses.",
+    "bullets_en": [
+      "Multi-role User Portals",
+      "Workflow & Access Control",
+      "Business Management Systems"
+    ]
+  }
+]

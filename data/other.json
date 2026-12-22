@@ -1,0 +1,39 @@
+[
+  {
+    "icon": "✦",
+    "title": "دستاوردها",
+    "text": "کسب درآمد از پلتفرم‌های باگ‌بانتی خارجی (مارس ۲۰۲۵) و پلتفرم‌های داخلی (آذر ۱۴۰۳).",
+    "id": "achievements",
+    "title_en": "Achievements",
+    "text_en": "Earned bug bounty rewards through international platforms (March 2025) and local platforms (December 2024).",
+    "resume_profiles": [
+      "developer",
+      "security",
+      "hybrid"
+    ]
+  },
+  {
+    "icon": "＋",
+    "title": "فعالیت داوطلبانه",
+    "text": "همکاری با تیم آپا دانشگاه خلیج فارس (تیر ۱۴۰۰).",
+    "id": "volunteering",
+    "title_en": "Volunteer Experience",
+    "text_en": "Collaborated with the Computer Emergency Response Team (CERT/APA) at Persian Gulf University (July 2021).",
+    "resume_profiles": [
+      "developer",
+      "hybrid"
+    ]
+  },
+  {
+    "icon": "⌁",
+    "title": "علاقه‌مندی‌های حرفه‌ای",
+    "text": "امنیت وب، مهندسی نرم‌افزار، معماری سامانه‌ها، توسعه وردپرس و شبکه.",
+    "id": "interests",
+    "title_en": "Professional Interests",
+    "text_en": "Web application security, software engineering, system architecture, WordPress development and networking.",
+    "resume_profiles": [
+      "developer",
+      "hybrid"
+    ]
+  }
+]

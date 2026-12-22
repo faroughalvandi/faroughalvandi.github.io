@@ -1,0 +1,736 @@
+{
+  "developer": {
+    "fa": {
+      "title": "توسعه‌دهنده وب و مهندس وردپرس",
+      "label": "توسعه وب",
+      "subtitle": "توسعه سامانه‌های تحت وب، افزونه‌ها و قالب‌های اختصاصی",
+      "summary": "توسعه‌دهنده وب و وردپرس با تجربه پروژه‌ای و مستقل در طراحی و پیاده‌سازی سامانه‌های تحت وب، افزونه‌ها و قالب‌های اختصاصی. تمرکز بر معماری ماژولار، پنل‌های مدیریتی، پورتال‌های چندنقشی، گردش‌کارهای عملیاتی و ساخت محصولات قابل توسعه با PHP، JavaScript، Python و Django.",
+      "highlights": [
+        "توسعه افزونه‌ها و قالب‌های اختصاصی WordPress",
+        "طراحی پنل‌های مدیریتی و پورتال‌های چندنقشی",
+        "پیاده‌سازی گردش‌کارهای مالی و عملیاتی",
+        "توسعه فروشگاه و سامانه‌های مبتنی بر Django"
+      ],
+      "experience": [
+        {
+          "role": "توسعه‌دهنده وب و وردپرس مستقل",
+          "company": "فعالیت پروژه‌ای و مستقل",
+          "date": "فعالیت مستقل",
+          "bullets": [
+            "طراحی و توسعه افزونه‌های ماژولار وردپرس و بخش‌های مدیریتی اختصاصی.",
+            "پیاده‌سازی پورتال‌های مستقل برای نقش‌های مختلف کاربران و کنترل دسترسی مبتنی بر نقش.",
+            "توسعه قابلیت‌های مدیریت داده، گردش‌کارها، گزارش‌ها و ارتباط با REST API.",
+            "توجه به نگهداشت‌پذیری، ساختار ماژولار، تجربه کاربری و رابط‌های فارسی و راست‌چین."
+          ],
+          "sourceId": "web-wordpress-developer"
+        },
+        {
+          "role": "توسعه‌دهنده نرم‌افزار وب",
+          "company": "پروژه‌های مستقل",
+          "date": "فعالیت پروژه‌ای",
+          "bullets": [
+            "پیاده‌سازی فروشگاه اینترنتی فارسی با Django و PostgreSQL.",
+            "توسعه صفحات داینامیک، مدیریت محصولات و ساختارهای پایه فروشگاهی.",
+            "کار با محیط Linux، Git و چرخه توسعه و استقرار برنامه‌های وب."
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "name": "BuildingPro",
+          "state": "در حال توسعه",
+          "desc": "سامانه ماژولار مدیریت ساختمان مبتنی بر افزونه اختصاصی وردپرس و پورتال‌های کاربری.",
+          "bullets": [
+            "مدیریت ساختمان‌ها، واحدها، مالکان، نمایندگان و ساکنان",
+            "مدیریت هزینه‌ها، دوره‌های شارژ، پرداخت‌ها و گزارش‌های مالی",
+            "مدیریت پیمانکاران، قراردادها، دارایی‌ها و امکانات",
+            "پورتال‌های مستقل چندنقشی با کنترل دسترسی"
+          ],
+          "stack": "WordPress · PHP · JavaScript · MySQL",
+          "sourceId": "buildingpro"
+        },
+        {
+          "name": "RentalPro",
+          "state": "در حال طراحی و توسعه",
+          "desc": "پلتفرم چندنقشی اجاره تجهیزات و ابزار ساختمانی با محوریت چرخه عرضه، رزرو و قرارداد.",
+          "bullets": [
+            "پنل مالک حقیقی و شرکت‌های اجاره‌دهنده",
+            "ثبت تجهیزات، قیمت، ودیعه و محدوده خدمات",
+            "تقویم دسترس‌پذیری، درخواست رزرو و مدیریت قرارداد",
+            "مدیریت مرکزی، تأیید آگهی و فرآیندهای تسویه"
+          ],
+          "stack": "WordPress · PHP · JavaScript · MySQL",
+          "sourceId": "rentalpro"
+        },
+        {
+          "name": "فروشگاه آجیل و خشکبار",
+          "state": "پیاده‌سازی‌شده",
+          "desc": "فروشگاه اینترنتی فارسی مبتنی بر Django با مدیریت محصولات و دسته‌بندی‌ها.",
+          "bullets": [
+            "صفحات محصول و دسته‌بندی فروشگاهی",
+            "مدیریت محصولات از پنل Django",
+            "پایگاه داده PostgreSQL و رابط فارسی راست‌چین"
+          ],
+          "stack": "Python · Django · PostgreSQL · HTML · CSS · JavaScript",
+          "sourceId": "ajil"
+        }
+      ],
+      "skills": [
+        {
+          "name": "WordPress Engineering",
+          "values": "Plugin Development · Theme Development · WordPress Hooks · REST API · Custom Admin Panels · Custom Database · Roles & Capabilities"
+        },
+        {
+          "name": "Web Development",
+          "values": "PHP · JavaScript · Python · Django · HTML5 · CSS3 · Responsive UI"
+        },
+        {
+          "name": "Data & Infrastructure",
+          "values": "MySQL · PostgreSQL · SQL · Linux · Git · HTTP · TCP/IP · DNS"
+        },
+        {
+          "name": "Application Security Awareness",
+          "values": "OWASP · Secure Development · Authentication · Authorization · Access Control"
+        }
+      ],
+      "education": "تحصیلات دانشگاهی در مهندسی کامپیوتر، گرایش نرم‌افزار",
+      "institution": "دانشگاه خلیج فارس · بوشهر",
+      "period": "مهر ۱۳۹۳ تا دی ۱۳۹۸",
+      "courses": [
+        {
+          "name": "دوره توسعه وب با فریمورک Django",
+          "provider": "مؤسسه توسینسو",
+          "date": "فوریه ۲۰۲۴",
+          "url": "https://tosinso.com/files/get/c236024d-7f95-4709-b3ea-4dadc1becb80"
+        }
+      ],
+      "extras": [
+        {
+          "sourceId": "volunteering",
+          "text": "همکاری با تیم آپا دانشگاه خلیج فارس (تیر ۱۴۰۰)."
+        },
+        {
+          "sourceId": "interests",
+          "text": "امنیت وب، مهندسی نرم‌افزار، معماری سامانه‌ها، توسعه وردپرس و شبکه."
+        }
+      ],
+      "findings": []
+    },
+    "en": {
+      "title": "Web Developer & WordPress Engineer",
+      "label": "Web Development",
+      "subtitle": "Web applications, custom plugins and tailored WordPress themes",
+      "summary": "Independent, project-based web developer focused on building web applications, custom WordPress plugins and themes. Interested in modular architecture, administrative dashboards, multi-role portals, operational workflows and maintainable products using PHP, JavaScript, Python and Django.",
+      "highlights": [
+        "Custom WordPress plugin and theme development",
+        "Administrative dashboards and multi-role portals",
+        "Operational and financial workflow implementation",
+        "Django-based web stores and applications"
+      ],
+      "experience": [
+        {
+          "role": "Independent Web & WordPress Developer",
+          "company": "Independent / Project-Based Work",
+          "date": "Independent projects",
+          "bullets": [
+            "Designed and developed modular WordPress plugins and custom administration features.",
+            "Implemented standalone user portals for multiple roles with role-based access control.",
+            "Built data-management features, operational workflows, reports and REST API integrations.",
+            "Focused on maintainability, modular structure, user experience and Persian/RTL interfaces."
+          ],
+          "sourceId": "web-wordpress-developer"
+        },
+        {
+          "role": "Web Application Developer",
+          "company": "Independent Projects",
+          "date": "Project-based",
+          "bullets": [
+            "Implemented a Persian e-commerce website using Django and PostgreSQL.",
+            "Developed dynamic pages, product management and core storefront functionality.",
+            "Worked with Linux environments, Git and web application development workflows."
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "name": "BuildingPro",
+          "state": "In Development",
+          "desc": "A modular building-management solution built around a custom WordPress plugin and dedicated user portals.",
+          "bullets": [
+            "Buildings, units, owners, representatives and residents management",
+            "Expenses, charge periods, payments and financial reporting",
+            "Contractors, contracts, assets and facilities management",
+            "Multi-role portals with role-based access control"
+          ],
+          "stack": "WordPress · PHP · JavaScript · MySQL",
+          "sourceId": "buildingpro"
+        },
+        {
+          "name": "RentalPro",
+          "state": "Design & Development",
+          "desc": "A multi-role marketplace concept for construction equipment rental, covering the rental lifecycle.",
+          "bullets": [
+            "Dedicated portals for individual owners and rental companies",
+            "Equipment listings, pricing, deposits and service areas",
+            "Availability calendar, booking requests and contract workflows",
+            "Central administration, listing review and settlement processes"
+          ],
+          "stack": "WordPress · PHP · JavaScript · MySQL",
+          "sourceId": "rentalpro"
+        },
+        {
+          "name": "Django Nuts & Dried Fruits Store",
+          "state": "Implemented",
+          "desc": "A Persian-language e-commerce website built with Django.",
+          "bullets": [
+            "Storefront product and category pages",
+            "Product management through the Django administration",
+            "PostgreSQL database and Persian RTL interface"
+          ],
+          "stack": "Python · Django · PostgreSQL · HTML · CSS · JavaScript",
+          "sourceId": "ajil"
+        }
+      ],
+      "skills": [
+        {
+          "name": "WordPress Engineering",
+          "values": "Plugin Development · Theme Development · WordPress Hooks · REST API · Custom Admin Panels · Custom Database · Roles & Capabilities"
+        },
+        {
+          "name": "Web Development",
+          "values": "PHP · JavaScript · Python · Django · HTML5 · CSS3 · Responsive UI"
+        },
+        {
+          "name": "Data & Infrastructure",
+          "values": "MySQL · PostgreSQL · SQL · Linux · Git · HTTP · TCP/IP · DNS"
+        },
+        {
+          "name": "Application Security Awareness",
+          "values": "OWASP · Secure Development · Authentication · Authorization · Access Control"
+        }
+      ],
+      "education": "University studies in Computer Engineering, Software Engineering",
+      "institution": "Persian Gulf University · Bushehr, Iran",
+      "period": "Oct 2014 – Jan 2020",
+      "courses": [
+        {
+          "name": "Web Development with Django",
+          "provider": "Tosinso Institute",
+          "date": "February 2024",
+          "url": "https://tosinso.com/files/get/c236024d-7f95-4709-b3ea-4dadc1becb80"
+        }
+      ],
+      "extras": [
+        {
+          "sourceId": "volunteering",
+          "text": "Collaborated with the Computer Emergency Response Team (CERT/APA) at Persian Gulf University (July 2021)."
+        },
+        {
+          "sourceId": "interests",
+          "text": "Web application security, software engineering, system architecture, WordPress development and networking."
+        }
+      ],
+      "findings": []
+    }
+  },
+  "security": {
+    "fa": {
+      "title": "متخصص تست نفوذ برنامه‌های تحت وب",
+      "label": "امنیت برنامه‌های تحت وب",
+      "subtitle": "ارزیابی امنیت، پژوهش آسیب‌پذیری و باگ‌بانتی",
+      "summary": "پژوهشگر امنیت برنامه‌های تحت وب و باگ‌هانتر مستقل با تمرکز بر ارزیابی امنیت وب‌اپلیکیشن‌ها، شناسایی آسیب‌پذیری‌ها و تهیه گزارش‌های قابل بازتولید. تجربه فعالیت در برنامه‌های باگ‌بانتی و گزارش‌هایی که توسط تیم‌های تریاژ تأیید شده‌اند؛ با توجه ویژه به منطق کسب‌وکار، کنترل دسترسی، احراز هویت و امنیت API.",
+      "highlights": [
+        "تست نفوذ وب و ارزیابی امنیت برنامه‌ها",
+        "تحلیل Business Logic و کنترل دسترسی",
+        "بررسی احراز هویت، نشست و امنیت API",
+        "مستندسازی و گزارش مسئولانه آسیب‌پذیری‌ها"
+      ],
+      "experience": [
+        {
+          "role": "پژوهشگر امنیت وب و باگ‌هانتر مستقل",
+          "company": "برنامه‌های باگ‌بانتی و فعالیت مستقل",
+          "date": "از بهمن ۱۴۰۲ تاکنون",
+          "bullets": [
+            "اجرای فرایند شناسایی و بررسی سطح حمله در محدوده‌های مجاز برنامه‌های باگ‌بانتی.",
+            "تحلیل منطق کسب‌وکار، کنترل دسترسی، احراز هویت و جریان‌های حساس برنامه.",
+            "بررسی آسیب‌پذیری‌های سمت کاربر، سمت سرور و API و تهیه شواهد قابل بازتولید.",
+            "تهیه گزارش فنی مسئولانه و پیگیری نتیجه بررسی تیم‌های تریاژ."
+          ],
+          "sourceId": "web-security-researcher"
+        }
+      ],
+      "findings": [
+        {
+          "title": "Host Header Injection → Open Redirect",
+          "target": "دیوار · پلتفرم ستون",
+          "date": "خرداد ۱۴۰۵",
+          "detail": "گزارش توسط تیم تریاژ تأیید شد و پاداش باگ‌بانتی پرداخت شد.",
+          "sourceId": "host-header-open-redirect"
+        },
+        {
+          "title": "Stored XSS & Reflected XSS",
+          "target": "بیت‌جاب",
+          "date": "مرداد ۱۴۰۴",
+          "detail": "دو مورد در وب‌سایت اصلی و زیردامنه‌ها؛ تأیید و تقدیر تیم تریاژ.",
+          "sourceId": "stored-reflected-xss"
+        },
+        {
+          "title": "Exposure of Phone Numbers in Archived Pages",
+          "target": "ایرانسل",
+          "date": "فروردین ۱۴۰۴",
+          "detail": "گزارش افشای شماره‌های تلفن در صفحات آرشیوشده تأیید شد.",
+          "sourceId": "archived-phone-number-exposure"
+        },
+        {
+          "title": "2FA Bypass · Missing Server-side OTP Verification",
+          "target": "ژاکت",
+          "date": "آذر ۱۴۰۳",
+          "detail": "گزارش نقص اعتبارسنجی کد یک‌بارمصرف در سمت سرور تأیید شد.",
+          "sourceId": "two-factor-otp-bypass"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Web Security Testing",
+          "values": "Web Penetration Testing · OWASP Top 10 · Reconnaissance · Burp Suite"
+        },
+        {
+          "name": "Access Control & Business Logic",
+          "values": "Business Logic Testing · IDOR · Authorization · Authentication Flows · Session Management"
+        },
+        {
+          "name": "Common Web Vulnerabilities",
+          "values": "XSS · SQL Injection · CSRF · Open Redirect · Host Header Injection"
+        },
+        {
+          "name": "API & Supporting Technologies",
+          "values": "API Security · HTTP · Cookies · JWT · JavaScript · Python · Linux · Networking"
+        }
+      ],
+      "projects": [
+        {
+          "name": "Security-minded Product Development",
+          "state": "Project Work",
+          "desc": "توسعه پروژه‌های وب با توجه به کنترل دسترسی، نقش‌ها، احراز هویت و اعتبارسنجی سمت سرور.",
+          "bullets": [
+            "طراحی نقش‌ها و سطوح دسترسی در پورتال‌های چندنقشی",
+            "توجه به اعتبارسنجی سمت سرور در گردش‌کارها",
+            "ساخت قابلیت‌های مدیریتی و عملیاتی قابل ارزیابی"
+          ],
+          "stack": "WordPress · PHP · JavaScript · Python"
+        }
+      ],
+      "education": "تحصیلات دانشگاهی در مهندسی کامپیوتر، گرایش نرم‌افزار",
+      "institution": "دانشگاه خلیج فارس · بوشهر",
+      "period": "مهر ۱۳۹۳ تا دی ۱۳۹۸",
+      "courses": [
+        {
+          "name": "دوره توسعه وب با فریمورک Django",
+          "provider": "مؤسسه توسینسو",
+          "date": "فوریه ۲۰۲۴",
+          "url": "https://tosinso.com/files/get/c236024d-7f95-4709-b3ea-4dadc1becb80"
+        }
+      ],
+      "extras": [
+        {
+          "sourceId": "",
+          "text": "گزارش مسئولانه و رعایت محدوده مجاز تست و محرمانگی اطلاعات"
+        },
+        {
+          "sourceId": "",
+          "text": "فعالیت در پلتفرم‌های باگ‌بانتی از جمله HackerOne و راورو"
+        }
+      ]
+    },
+    "en": {
+      "title": "Web Application Penetration Tester",
+      "label": "Application Security",
+      "subtitle": "Security testing, vulnerability research and bug bounty",
+      "summary": "Independent web application security researcher and bug bounty hunter focused on assessing web application security, identifying vulnerabilities and preparing reproducible reports. Has participated in bug bounty programs with findings validated by triage teams, with particular interest in business logic, access control, authentication and API security.",
+      "highlights": [
+        "Web application security testing",
+        "Business logic and access-control analysis",
+        "Authentication, session and API security review",
+        "Responsible vulnerability documentation and reporting"
+      ],
+      "experience": [
+        {
+          "role": "Independent Web Security Researcher & Bug Bounty Hunter",
+          "company": "Bug Bounty Programs and Independent Research",
+          "date": "Since January 2024",
+          "bullets": [
+            "Performed reconnaissance and attack-surface review within authorized bug bounty scopes.",
+            "Analyzed business logic, access control, authentication and sensitive application workflows.",
+            "Investigated client-side, server-side and API issues and prepared reproducible evidence.",
+            "Produced responsible technical reports and followed triage validation outcomes."
+          ],
+          "sourceId": "web-security-researcher"
+        }
+      ],
+      "findings": [
+        {
+          "title": "Host Header Injection → Open Redirect",
+          "target": "Divar · Soton Platform",
+          "date": "June 2026",
+          "detail": "Validated by the triage team; a bug bounty reward was issued.",
+          "sourceId": "host-header-open-redirect"
+        },
+        {
+          "title": "Stored XSS & Reflected XSS",
+          "target": "BitJob",
+          "date": "August 2025",
+          "detail": "Two findings affecting the main website and subdomains; acknowledged by triage.",
+          "sourceId": "stored-reflected-xss"
+        },
+        {
+          "title": "Exposure of Phone Numbers in Archived Pages",
+          "target": "Irancell",
+          "date": "April 2025",
+          "detail": "The report concerning phone-number exposure in archived pages was validated.",
+          "sourceId": "archived-phone-number-exposure"
+        },
+        {
+          "title": "2FA Bypass · Missing Server-side OTP Verification",
+          "target": "Zhaket",
+          "date": "December 2024",
+          "detail": "The report concerning missing server-side one-time-password validation was validated.",
+          "sourceId": "two-factor-otp-bypass"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Web Security Testing",
+          "values": "Web Penetration Testing · OWASP Top 10 · Reconnaissance · Burp Suite"
+        },
+        {
+          "name": "Access Control & Business Logic",
+          "values": "Business Logic Testing · IDOR · Authorization · Authentication Flows · Session Management"
+        },
+        {
+          "name": "Common Web Vulnerabilities",
+          "values": "XSS · SQL Injection · CSRF · Open Redirect · Host Header Injection"
+        },
+        {
+          "name": "API & Supporting Technologies",
+          "values": "API Security · HTTP · Cookies · JWT · JavaScript · Python · Linux · Networking"
+        }
+      ],
+      "projects": [
+        {
+          "name": "Security-minded Product Development",
+          "state": "Project Work",
+          "desc": "Web product development with attention to access control, roles, authentication and server-side validation.",
+          "bullets": [
+            "Role and permission design for multi-role portals",
+            "Server-side validation across operational workflows",
+            "Development of administrative and operational features with security considerations"
+          ],
+          "stack": "WordPress · PHP · JavaScript · Python"
+        }
+      ],
+      "education": "University studies in Computer Engineering, Software Engineering",
+      "institution": "Persian Gulf University · Bushehr, Iran",
+      "period": "Oct 2014 – Jan 2020",
+      "courses": [
+        {
+          "name": "Web Development with Django",
+          "provider": "Tosinso Institute",
+          "date": "February 2024",
+          "url": "https://tosinso.com/files/get/c236024d-7f95-4709-b3ea-4dadc1becb80"
+        }
+      ],
+      "extras": [
+        {
+          "sourceId": "",
+          "text": "Responsible disclosure, authorized testing scope and confidentiality practices"
+        },
+        {
+          "sourceId": "",
+          "text": "Bug bounty platform activity including HackerOne and Ravo"
+        }
+      ]
+    }
+  },
+  "hybrid": {
+    "fa": {
+      "title": "توسعه‌دهنده نرم‌افزار و پژوهشگر امنیت",
+      "label": "توسعه نرم‌افزار و امنیت",
+      "subtitle": "مهندسی وب با رویکرد امنیت برنامه‌ها",
+      "summary": "توسعه‌دهنده وب و پژوهشگر امنیت برنامه‌های تحت وب با رویکرد ترکیبی مهندسی نرم‌افزار و امنیت کاربردی. تجربه پروژه‌ای در توسعه افزونه‌ها و سامانه‌های وردپرسی و برنامه‌های Django، در کنار فعالیت مستقل در تست امنیت وب و گزارش آسیب‌پذیری‌های تأییدشده.",
+      "highlights": [
+        "توسعه محصول و سامانه‌های مبتنی بر وب",
+        "طراحی افزونه، قالب و پورتال‌های WordPress",
+        "تست امنیت وب و تحلیل آسیب‌پذیری‌ها",
+        "توجه به امنیت طراحی، احراز هویت و کنترل دسترسی"
+      ],
+      "experience": [
+        {
+          "role": "توسعه‌دهنده وب و وردپرس مستقل",
+          "company": "فعالیت پروژه‌ای و مستقل",
+          "date": "فعالیت پروژه‌ای",
+          "bullets": [
+            "توسعه افزونه‌های ماژولار، پنل‌های مدیریتی و پورتال‌های چندنقشی.",
+            "پیاده‌سازی گردش‌کارهای مالی و عملیاتی و تعامل با REST API.",
+            "توسعه فروشگاه اینترنتی فارسی با Django و PostgreSQL."
+          ],
+          "sourceId": "web-wordpress-developer"
+        },
+        {
+          "role": "پژوهشگر امنیت وب و باگ‌هانتر مستقل",
+          "company": "برنامه‌های باگ‌بانتی و فعالیت مستقل",
+          "date": "از بهمن ۱۴۰۲ تاکنون",
+          "bullets": [
+            "ارزیابی امنیت وب‌اپلیکیشن‌ها در محدوده‌های مجاز و گزارش مسئولانه آسیب‌پذیری‌ها.",
+            "تحلیل منطق کسب‌وکار، کنترل دسترسی، احراز هویت و امنیت API.",
+            "ثبت شواهد قابل بازتولید و پیگیری اعتبارسنجی گزارش‌ها توسط تیم تریاژ."
+          ],
+          "sourceId": "web-security-researcher"
+        }
+      ],
+      "projects": [
+        {
+          "name": "BuildingPro",
+          "state": "در حال توسعه",
+          "desc": "سامانه مدیریت ساختمان با افزونه اختصاصی وردپرس و پورتال‌های چندنقشی.",
+          "bullets": [
+            "ماژول‌های ساختمان، واحد، ساکن، مالک و نماینده",
+            "امور مالی، هزینه‌ها، پرداخت‌ها و گزارش‌ها",
+            "قراردادها، پیمانکاران، دارایی‌ها و امکانات",
+            "نقش‌ها و دسترسی‌های تفکیک‌شده"
+          ],
+          "stack": "WordPress · PHP · JavaScript · MySQL",
+          "sourceId": "buildingpro"
+        },
+        {
+          "name": "RentalPro",
+          "state": "در حال طراحی و توسعه",
+          "desc": "پلتفرم اجاره تجهیزات ساختمانی با مدیریت آگهی، رزرو و قرارداد.",
+          "bullets": [
+            "پنل مالک و شرکت",
+            "مدیریت فهرست تجهیزات و تقویم رزرو",
+            "گردش‌کار بررسی، قرارداد و تسویه"
+          ],
+          "stack": "WordPress · PHP · JavaScript · MySQL",
+          "sourceId": "rentalpro"
+        },
+        {
+          "name": "فروشگاه آجیل و خشکبار",
+          "state": "پیاده‌سازی‌شده",
+          "desc": "فروشگاه اینترنتی فارسی توسعه‌یافته با Django.",
+          "bullets": [
+            "مدیریت محصول و دسته‌بندی",
+            "PostgreSQL و رابط فارسی راست‌چین"
+          ],
+          "stack": "Python · Django · PostgreSQL",
+          "sourceId": "ajil"
+        }
+      ],
+      "findings": [
+        {
+          "title": "Host Header Injection → Open Redirect",
+          "target": "دیوار · پلتفرم ستون",
+          "date": "خرداد ۱۴۰۵",
+          "detail": "تأیید تیم تریاژ و دریافت پاداش باگ‌بانتی.",
+          "sourceId": "host-header-open-redirect"
+        },
+        {
+          "title": "Stored XSS & Reflected XSS",
+          "target": "بیت‌جاب",
+          "date": "مرداد ۱۴۰۴",
+          "detail": "دو گزارش تأییدشده در وب‌سایت و زیردامنه‌ها.",
+          "sourceId": "stored-reflected-xss"
+        },
+        {
+          "title": "2FA Bypass · Missing Server-side OTP Verification",
+          "target": "ژاکت",
+          "date": "آذر ۱۴۰۳",
+          "detail": "گزارش تأییدشده نقص اعتبارسنجی OTP در سمت سرور.",
+          "sourceId": "two-factor-otp-bypass"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Software & Web Engineering",
+          "values": "PHP · Python · JavaScript · Django · HTML5 · CSS3 · REST API"
+        },
+        {
+          "name": "WordPress Development",
+          "values": "Plugin Architecture · Theme Development · Hooks · Custom Admin · Roles & Capabilities"
+        },
+        {
+          "name": "Application Security",
+          "values": "Web Penetration Testing · OWASP · Business Logic · IDOR · XSS · SQL Injection · CSRF · API Security"
+        },
+        {
+          "name": "Infrastructure & Data",
+          "values": "MySQL · PostgreSQL · SQL · Linux · Git · HTTP · TCP/IP · DNS · Burp Suite"
+        }
+      ],
+      "education": "تحصیلات دانشگاهی در مهندسی کامپیوتر، گرایش نرم‌افزار",
+      "institution": "دانشگاه خلیج فارس · بوشهر",
+      "period": "مهر ۱۳۹۳ تا دی ۱۳۹۸",
+      "courses": [
+        {
+          "name": "دوره توسعه وب با فریمورک Django",
+          "provider": "مؤسسه توسینسو",
+          "date": "فوریه ۲۰۲۴",
+          "url": "https://tosinso.com/files/get/c236024d-7f95-4709-b3ea-4dadc1becb80"
+        }
+      ],
+      "extras": [
+        {
+          "sourceId": "volunteering",
+          "text": "همکاری با تیم آپا دانشگاه خلیج فارس (تیر ۱۴۰۰)."
+        },
+        {
+          "sourceId": "achievements",
+          "text": "کسب درآمد از پلتفرم‌های باگ‌بانتی خارجی (مارس ۲۰۲۵) و پلتفرم‌های داخلی (آذر ۱۴۰۳)."
+        }
+      ]
+    },
+    "en": {
+      "title": "Software Developer & Security Researcher",
+      "label": "Software Engineering & Security",
+      "subtitle": "Web engineering with an application-security mindset",
+      "summary": "Web developer and application security researcher combining software engineering with practical security testing. Project-based experience building custom WordPress plugins, portals and Django applications, alongside independent web security research and validated vulnerability reporting.",
+      "highlights": [
+        "Web product and application development",
+        "Custom WordPress plugins, themes and portals",
+        "Web security testing and vulnerability analysis",
+        "Security-aware design, authentication and access control"
+      ],
+      "experience": [
+        {
+          "role": "Independent Web & WordPress Developer",
+          "company": "Independent / Project-Based Work",
+          "date": "Project-based",
+          "bullets": [
+            "Developed modular plugins, administration dashboards and multi-role portals.",
+            "Implemented financial and operational workflows and REST API integrations.",
+            "Built a Persian e-commerce website with Django and PostgreSQL."
+          ],
+          "sourceId": "web-wordpress-developer"
+        },
+        {
+          "role": "Independent Web Security Researcher & Bug Bounty Hunter",
+          "company": "Bug Bounty Programs and Independent Research",
+          "date": "Since January 2024",
+          "bullets": [
+            "Assessed web application security within authorized scopes and responsibly reported vulnerabilities.",
+            "Analyzed business logic, access control, authentication and API security.",
+            "Prepared reproducible evidence and followed triage validation outcomes."
+          ],
+          "sourceId": "web-security-researcher"
+        }
+      ],
+      "projects": [
+        {
+          "name": "BuildingPro",
+          "state": "In Development",
+          "desc": "Building-management solution using a custom WordPress plugin and multi-role portals.",
+          "bullets": [
+            "Building, unit, resident, owner and representative modules",
+            "Expenses, payments and financial reporting",
+            "Contracts, contractors, assets and facilities",
+            "Separated roles and permissions"
+          ],
+          "stack": "WordPress · PHP · JavaScript · MySQL",
+          "sourceId": "buildingpro"
+        },
+        {
+          "name": "RentalPro",
+          "state": "Design & Development",
+          "desc": "Construction equipment rental platform for listings, bookings and contracts.",
+          "bullets": [
+            "Owner and company portals",
+            "Equipment inventory and booking calendar",
+            "Review, contract and settlement workflows"
+          ],
+          "stack": "WordPress · PHP · JavaScript · MySQL",
+          "sourceId": "rentalpro"
+        },
+        {
+          "name": "Django Nuts & Dried Fruits Store",
+          "state": "Implemented",
+          "desc": "Persian-language e-commerce website developed with Django.",
+          "bullets": [
+            "Product and category management",
+            "PostgreSQL and Persian RTL interface"
+          ],
+          "stack": "Python · Django · PostgreSQL",
+          "sourceId": "ajil"
+        }
+      ],
+      "findings": [
+        {
+          "title": "Host Header Injection → Open Redirect",
+          "target": "Divar · Soton Platform",
+          "date": "June 2026",
+          "detail": "Validated by triage; a bug bounty reward was issued.",
+          "sourceId": "host-header-open-redirect"
+        },
+        {
+          "title": "Stored XSS & Reflected XSS",
+          "target": "BitJob",
+          "date": "August 2025",
+          "detail": "Two validated findings on the website and subdomains.",
+          "sourceId": "stored-reflected-xss"
+        },
+        {
+          "title": "2FA Bypass · Missing Server-side OTP Verification",
+          "target": "Zhaket",
+          "date": "December 2024",
+          "detail": "Validated report concerning missing server-side OTP verification.",
+          "sourceId": "two-factor-otp-bypass"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Software & Web Engineering",
+          "values": "PHP · Python · JavaScript · Django · HTML5 · CSS3 · REST API"
+        },
+        {
+          "name": "WordPress Development",
+          "values": "Plugin Architecture · Theme Development · Hooks · Custom Admin · Roles & Capabilities"
+        },
+        {
+          "name": "Application Security",
+          "values": "Web Penetration Testing · OWASP · Business Logic · IDOR · XSS · SQL Injection · CSRF · API Security"
+        },
+        {
+          "name": "Infrastructure & Data",
+          "values": "MySQL · PostgreSQL · SQL · Linux · Git · HTTP · TCP/IP · DNS · Burp Suite"
+        }
+      ],
+      "education": "University studies in Computer Engineering, Software Engineering",
+      "institution": "Persian Gulf University · Bushehr, Iran",
+      "period": "Oct 2014 – Jan 2020",
+      "courses": [
+        {
+          "name": "Web Development with Django",
+          "provider": "Tosinso Institute",
+          "date": "February 2024",
+          "url": "https://tosinso.com/files/get/c236024d-7f95-4709-b3ea-4dadc1becb80"
+        }
+      ],
+      "extras": [
+        {
+          "sourceId": "volunteering",
+          "text": "Collaborated with the Computer Emergency Response Team (CERT/APA) at Persian Gulf University (July 2021)."
+        },
+        {
+          "sourceId": "achievements",
+          "text": "Earned bug bounty rewards through international platforms (March 2025) and local platforms (December 2024)."
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "photo": "assets/images/profile/farough-alvandi-profile.jpg",
+    "email": "faroughalvandi@gmail.com",
+    "phone": "+98 918 654 3373",
+    "github": "https://github.com/faroughalvandi",
+    "sourceProfile": "data/profile.json",
+    "extrasShape": "Objects with sourceId + text; linked entries mirror data/other.json."
+  }
+}

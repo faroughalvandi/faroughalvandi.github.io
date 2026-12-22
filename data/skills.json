@@ -1,0 +1,64 @@
+[
+  {
+    "category": "امنیت برنامه‌های تحت وب",
+    "items": [
+      "Web Penetration Testing",
+      "OWASP",
+      "Business Logic",
+      "Access Control",
+      "IDOR",
+      "XSS",
+      "SQL Injection",
+      "CSRF",
+      "API Security",
+      "Burp Suite"
+    ],
+    "id": "web-security",
+    "category_en": "Web Application Security"
+  },
+  {
+    "category": "توسعه وردپرس",
+    "items": [
+      "Plugin Development",
+      "Theme Development",
+      "PHP",
+      "WordPress Hooks",
+      "REST API",
+      "Custom Database",
+      "Admin Dashboard",
+      "RTL"
+    ],
+    "id": "wordpress-engineering",
+    "category_en": "WordPress Engineering"
+  },
+  {
+    "category": "توسعه وب",
+    "items": [
+      "Python",
+      "Django",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "React",
+      "PHP",
+      "Laravel"
+    ],
+    "id": "web-development",
+    "category_en": "Web Development"
+  },
+  {
+    "category": "پایگاه داده و زیرساخت",
+    "items": [
+      "MySQL",
+      "PostgreSQL",
+      "SQL",
+      "Linux",
+      "Git",
+      "HTTP",
+      "TCP/IP",
+      "DNS"
+    ],
+    "id": "data-infrastructure",
+    "category_en": "Databases & Infrastructure"
+  }
+]
