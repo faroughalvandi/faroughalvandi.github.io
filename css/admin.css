@@ -74,3 +74,34 @@ details.item>.body{padding:6px 14px 14px;display:grid;gap:13px;border-top:1px so
 .item-row details.item>summary{min-height:42px}
 .item-row details.item[open]{grid-row:auto}
 @media(max-width:600px){.item-row{grid-template-columns:minmax(0,1fr);gap:3px}.item-actions{justify-content:flex-end;padding:0 5px 7px}.item-row details.item>summary{padding:10px}}
+/* Fix admin page vertical scrolling */
+html,
+body {
+    min-height: 100% !important;
+    height: auto !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+}
+
+body {
+    position: relative;
+}
+
+.app {
+    height: auto !important;
+    min-height: 100vh !important;
+    overflow: visible !important;
+}
+
+.main {
+    height: auto !important;
+    min-height: 100vh !important;
+    overflow: visible !important;
+    padding-bottom: 70px !important;
+}
+
+.editor-card,
+.form-root,
+.media-root {
+    overflow: visible;
+}
