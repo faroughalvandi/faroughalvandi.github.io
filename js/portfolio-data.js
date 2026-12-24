@@ -95,8 +95,21 @@
     const nav = document.querySelector('.topbar nav');
     const switchLink = nav?.querySelector('.portfolio-language-switch');
     if (switchLink) { switchLink.href = en ? 'portfolio.html' : 'portfolio.html?lang=en'; switchLink.textContent = en ? 'فارسی' : 'English'; switchLink.setAttribute('lang', en ? 'fa' : 'en'); }
+    const internshipProfileLink = document.getElementById('internshipProfileLink');
+    if (internshipProfileLink && !en) {
+      internshipProfileLink.href = 'resumes/internship-interests.html?lang=fa';
+      internshipProfileLink.textContent = 'مشاهده جزئیات علاقه‌مندی‌ها و حوزه‌های یادگیری ↗';
+    }
     if (!en) return;
     const ui = window.PORTFOLIO_EN_UI || {};
+    setText('#internshipProfileKicker', 'INTERNSHIP & LEARNING');
+    setText('#internshipProfileTitle', 'Professional & Personal Interests');
+    setText('#internshipProfileText', 'Alongside my current work in web development, software engineering and web application security, I am interested in learning and gaining practical experience in IT infrastructure, Linux and Windows server administration, Cisco networking, active and passive network infrastructure, IT support and offensive security.');
+    setText('#internshipProfileNote', 'This profile presents areas I would like to explore through learning and internship opportunities, separately from my current professional experience and skills.');
+    if (internshipProfileLink) {
+      internshipProfileLink.href = 'resumes/internship-interests.html?lang=en';
+      internshipProfileLink.textContent = 'Explore Internship Interests & Learning Areas ↗';
+    }
     const sideHeadings = document.querySelectorAll('.side-heading');
     if (sideHeadings[0]) sideHeadings[0].textContent = ui.contactHeading || 'Contact Information';
     if (sideHeadings[1]) sideHeadings[1].textContent = ui.areasHeading || 'Professional Areas';

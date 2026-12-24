@@ -18,3 +18,16 @@
   .is-fa .cv-main{margin-right:34%;}
   .is-en .cv-main{margin-left:34%;}
 }
+
+/* Personal interests and internship profile entry */
+.cv-section.personal-interests li{line-height:1.75}
+.internship-callout{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:28px auto 0;padding:24px 28px;border:1px solid #d5e4e6;border-right:4px solid var(--teal);border-radius:16px;background:linear-gradient(120deg,#fff 0%,#f2f8f7 100%);box-shadow:0 10px 24px rgba(26,47,73,.05)}
+.internship-callout h2{margin:5px 0 4px;color:var(--navy);font-size:17px}
+.internship-callout p{margin:0;color:var(--muted);font-size:11px;max-width:620px}
+.internship-link{white-space:nowrap;margin:0;min-width:220px}
+@media(max-width:760px){.internship-callout{display:block;padding:18px}.internship-link{margin-top:14px;white-space:normal}}
+@media print{.internship-callout{box-shadow:none;background:#fff!important;break-inside:avoid}}
+
+/* Internship profile callout on the landing page: preserve logical accent in both directions. */
+.selector-page[dir="ltr"] .internship-callout { border-right: 1px solid #d5e4e6; border-left: 4px solid var(--teal); }
+.selector-page[dir="ltr"] .internship-link { direction: ltr; }

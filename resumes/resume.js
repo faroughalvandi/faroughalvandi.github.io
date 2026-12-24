@@ -150,13 +150,13 @@
     name:'فاروق الوندی', contact:'اطلاعات تماس', email:'ایمیل', phone:'تلفن', github:'گیت‌هاب', focus:'حوزه تخصصی',
     summary:'خلاصه حرفه‌ای', highlights:'شایستگی‌های کلیدی', experience:'سوابق و فعالیت حرفه‌ای', projects:'پروژه‌های منتخب',
     findings:'گزارش‌ها و پژوهش‌های امنیتی', skills:'مهارت‌های فنی', education:'تحصیلات', courses:'دوره‌ها و آموزش‌ها',
-    additional:'فعالیت‌های تکمیلی', print:'چاپ / ذخیره به PDF', back:'بازگشت به انتخاب رزومه', language:'English',
+    additional:'فعالیت‌ها و دستاوردهای تکمیلی', personal:'علاقه‌مندی‌های شخصی', print:'چاپ / ذخیره به PDF', back:'بازگشت به انتخاب رزومه', language:'English',
     status:'وضعیت', stack:'فناوری‌ها', provider:'برگزارکننده', date:'تاریخ', note:'برای ذخیره PDF، در پنجره چاپ مرورگر گزینه Save as PDF را انتخاب کنید.'
   } : {
     name:'Farough Alvandi',contact:'CONTACT',email:'Email',phone:'Phone',github:'GitHub',focus:'SPECIALIZATION',
     summary:'PROFESSIONAL SUMMARY',highlights:'CORE STRENGTHS',experience:'EXPERIENCE',projects:'SELECTED PROJECTS',
     findings:'SECURITY RESEARCH & VALIDATED FINDINGS',skills:'TECHNICAL SKILLS',education:'EDUCATION',courses:'COURSES & TRAINING',
-    additional:'ADDITIONAL ACTIVITIES',print:'Print / Save as PDF',back:'All resume profiles',language:'فارسی',
+    additional:'ADDITIONAL ACTIVITIES',personal:'PERSONAL INTERESTS',print:'Print / Save as PDF',back:'All resume profiles',language:'فارسی',
     status:'Status',stack:'Technology',provider:'Provider',date:'Date',note:'To save a PDF, choose “Save as PDF” in your browser print dialog.'
   };
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -189,7 +189,7 @@
   root.innerHTML = `
     <div class="cv-tools no-print">
       <a href="index.html?lang=${lang}" class="tool-link">← ${esc(labels.back)}</a>
-      <div><a href="view.html?profile=${profile}&lang=${fa?'en':'fa'}" class="tool-link">${esc(labels.language)}</a>
+      <div><a href="internship-interests.html?lang=${lang}" class="tool-link">${fa?'علاقه‌مندی‌های کارآموزی':'Internship Interests'}</a><a href="view.html?profile=${profile}&lang=${fa?'en':'fa'}" class="tool-link">${esc(labels.language)}</a>
       <button type="button" id="printResume" class="print-cta">${esc(labels.print)} ⎙</button></div>
     </div>
     <div class="cv-page">
@@ -215,6 +215,7 @@
           ${section(labels.skills, skills)}
           ${section(labels.education, `<article class="entry compact-entry"><h3>${esc(d.education)}</h3><p>${esc(d.institution)}</p><span class="date">${esc(d.period)}</span></article>`)}
           ${section(labels.courses, courses)}
+          ${Array.isArray(d.personal_interests) && d.personal_interests.length ? section(labels.personal, list(d.personal_interests), 'personal-interests') : ''}
           ${section(labels.additional, list(d.extras))}
         </aside>
         <main class="cv-main">

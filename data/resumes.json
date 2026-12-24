@@ -108,13 +108,17 @@
         {
           "sourceId": "volunteering",
           "text": "همکاری با تیم آپا دانشگاه خلیج فارس (تیر ۱۴۰۰)."
-        },
-        {
-          "sourceId": "interests",
-          "text": "امنیت وب، مهندسی نرم‌افزار، معماری سامانه‌ها، توسعه وردپرس و شبکه."
         }
       ],
-      "findings": []
+      "findings": [],
+      "personal_interests": [
+        "نظم و انضباط فردی، پایبندی به برنامه‌ریزی و مدیریت زمان.",
+        "یادگیری مهارت‌های جدید و توسعه مستمر توانمندی‌های فردی.",
+        "آموزش و به‌اشتراک‌گذاری مهارت‌ها و تجربیات با دیگران.",
+        "ورزش و فعالیت‌های بدنی و حفظ سبک زندگی فعال و سالم.",
+        "حضور در محیط‌های پویا و دوستانه و تعامل و همکاری با دیگران.",
+        "تفریح، گردش، سفر و طبیعت‌گردی در اوقات فراغت."
+      ]
     },
     "en": {
       "title": "Web Developer & WordPress Engineer",
@@ -224,13 +228,17 @@
         {
           "sourceId": "volunteering",
           "text": "Collaborated with the Computer Emergency Response Team (CERT/APA) at Persian Gulf University (July 2021)."
-        },
-        {
-          "sourceId": "interests",
-          "text": "Web application security, software engineering, system architecture, WordPress development and networking."
         }
       ],
-      "findings": []
+      "findings": [],
+      "personal_interests": [
+        "Personal discipline, consistent planning, and effective time management.",
+        "Continuous learning, acquiring new skills, and personal development.",
+        "Sharing knowledge and teaching skills and experience to others.",
+        "Sports and physical activities as part of an active, healthy lifestyle.",
+        "Enjoying dynamic, friendly environments and collaborating with others.",
+        "Recreation, travel, outdoor activities, and exploring nature."
+      ]
     }
   },
   "security": {
@@ -340,6 +348,14 @@
           "sourceId": "",
           "text": "فعالیت در پلتفرم‌های باگ‌بانتی از جمله HackerOne و راورو"
         }
+      ],
+      "personal_interests": [
+        "نظم و انضباط فردی، پایبندی به برنامه‌ریزی و مدیریت زمان.",
+        "یادگیری مهارت‌های جدید و توسعه مستمر توانمندی‌های فردی.",
+        "آموزش و به‌اشتراک‌گذاری مهارت‌ها و تجربیات با دیگران.",
+        "ورزش و فعالیت‌های بدنی و حفظ سبک زندگی فعال و سالم.",
+        "حضور در محیط‌های پویا و دوستانه و تعامل و همکاری با دیگران.",
+        "تفریح، گردش، سفر و طبیعت‌گردی در اوقات فراغت."
       ]
     },
     "en": {
@@ -448,6 +464,14 @@
           "sourceId": "",
           "text": "Bug bounty platform activity including HackerOne and Ravo"
         }
+      ],
+      "personal_interests": [
+        "Personal discipline, consistent planning, and effective time management.",
+        "Continuous learning, acquiring new skills, and personal development.",
+        "Sharing knowledge and teaching skills and experience to others.",
+        "Sports and physical activities as part of an active, healthy lifestyle.",
+        "Enjoying dynamic, friendly environments and collaborating with others.",
+        "Recreation, travel, outdoor activities, and exploring nature."
       ]
     }
   },
@@ -586,6 +610,14 @@
           "sourceId": "achievements",
           "text": "کسب درآمد از پلتفرم‌های باگ‌بانتی خارجی (مارس ۲۰۲۵) و پلتفرم‌های داخلی (آذر ۱۴۰۳)."
         }
+      ],
+      "personal_interests": [
+        "نظم و انضباط فردی، پایبندی به برنامه‌ریزی و مدیریت زمان.",
+        "یادگیری مهارت‌های جدید و توسعه مستمر توانمندی‌های فردی.",
+        "آموزش و به‌اشتراک‌گذاری مهارت‌ها و تجربیات با دیگران.",
+        "ورزش و فعالیت‌های بدنی و حفظ سبک زندگی فعال و سالم.",
+        "حضور در محیط‌های پویا و دوستانه و تعامل و همکاری با دیگران.",
+        "تفریح، گردش، سفر و طبیعت‌گردی در اوقات فراغت."
       ]
     },
     "en": {
@@ -722,6 +754,14 @@
           "sourceId": "achievements",
           "text": "Earned bug bounty rewards through international platforms (March 2025) and local platforms (December 2024)."
         }
+      ],
+      "personal_interests": [
+        "Personal discipline, consistent planning, and effective time management.",
+        "Continuous learning, acquiring new skills, and personal development.",
+        "Sharing knowledge and teaching skills and experience to others.",
+        "Sports and physical activities as part of an active, healthy lifestyle.",
+        "Enjoying dynamic, friendly environments and collaborating with others.",
+        "Recreation, travel, outdoor activities, and exploring nature."
       ]
     }
   },

@@ -11,6 +11,7 @@ urls.push({loc:base+'/?lang=en',alts:[['fa',base+'/'],['en',base+'/?lang=en'],['
 urls.push({loc:base+'/portfolio.html',alts:[['fa',base+'/portfolio.html'],['en',base+'/portfolio.html?lang=en'],['x-default',base+'/portfolio.html']]});
 urls.push({loc:base+'/portfolio.html?lang=en',alts:[['fa',base+'/portfolio.html'],['en',base+'/portfolio.html?lang=en'],['x-default',base+'/portfolio.html']]});
 for(const profile of ['developer','security','hybrid']) for(const lang of ['fa','en']) urls.push({loc:`${base}/resumes/view.html?profile=${profile}&lang=${lang}`,alts:[['fa',`${base}/resumes/view.html?profile=${profile}&lang=fa`],['en',`${base}/resumes/view.html?profile=${profile}&lang=en`],['x-default',`${base}/resumes/view.html?profile=${profile}&lang=en`]]});
+for(const lang of ['fa','en']) urls.push({loc:`${base}/resumes/internship-interests.html?lang=${lang}`,alts:[['fa',`${base}/resumes/internship-interests.html?lang=fa`],['en',`${base}/resumes/internship-interests.html?lang=en`],['x-default',`${base}/resumes/internship-interests.html?lang=en`]]});
 let xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n';
 for(const u of urls){xml+='  <url>\n';xml+=`    <loc>${esc(u.loc)}</loc>\n`;for(const [lang,href] of u.alts)xml+=`    <xhtml:link rel="alternate" hreflang="${lang}" href="${esc(href)}"/>\n`;xml+='  </url>\n';}
 xml+='</urlset>\n';fs.writeFileSync(path.join(root,'sitemap.xml'),xml,'utf8');

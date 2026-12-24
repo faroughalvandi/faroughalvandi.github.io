@@ -288,9 +288,9 @@
   .profile-photo{display:none!important}
 }
 
-/* English portfolio locale: preserve the original sidebar position while switching text flow to LTR. */
+/* English portfolio locale: move the complete sidebar (photo, contact details and links) to the left; keep the main content on the right. */
 body.lang-en{font-family:Inter,Arial,sans-serif;line-height:1.72}
-body.lang-en .page-shell{direction:rtl}
+body.lang-en .page-shell{direction:ltr;grid-template-columns:290px minmax(0,1fr)}
 body.lang-en .sidebar,body.lang-en .content{direction:ltr;text-align:left}
 body.lang-en .sidebar{align-items:stretch}
 body.lang-en .sidebar h1,body.lang-en .sidebar-subtitle,body.lang-en .sidebar-foot,body.lang-en .availability{text-align:center}
@@ -318,7 +318,7 @@ body.lang-en .portfolio-language-switch{border:1px solid #d9e2ea;border-radius:2
 @media(max-width:760px){body.lang-en .sidebar{align-items:center}body.lang-en .sidebar .side-heading,body.lang-en .sidebar .contact-item,body.lang-en .sidebar .side-list{display:none}body.lang-en .topbar nav{justify-content:flex-start}}
 @media print{
   body.lang-en{direction:ltr!important;font-family:Inter,Arial,sans-serif!important}
-  body.lang-en .page-shell{direction:rtl!important}
+  body.lang-en .page-shell{direction:ltr!important}
   body.lang-en .content,body.lang-en .sidebar,body.lang-en .print-profile-header{direction:ltr!important;text-align:left!important}
   body.lang-en .print-profile-header{grid-template-columns:140px minmax(0,1fr)}
   body.lang-en .print-profile-copy{text-align:left!important}
@@ -329,3 +329,17 @@ body.lang-en .portfolio-language-switch{border:1px solid #d9e2ea;border-radius:2
   body.lang-en .timeline-dot{left:0!important;right:auto!important}
   body.lang-en .project-details>div{border-left:2px solid #d6eee6!important;border-right:0!important;padding-left:9px!important;padding-right:0!important}
 }
+
+
+/* Internship interests feature on the portfolio page. */
+.internship-profile-panel{display:flex;align-items:flex-start;gap:18px;padding:24px 26px;background:linear-gradient(125deg,#fff 0%,#f0f7f6 100%);border:1px solid #d9e8e5;border-inline-start:4px solid var(--green);border-radius:17px;box-shadow:var(--shadow)}
+.internship-profile-mark{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:12px;background:var(--green-soft);color:var(--green);font:800 21px Inter,sans-serif}
+.internship-profile-copy{min-width:0;flex:1}
+.internship-profile-copy>p{font-size:12px;color:#526176;margin:0 0 8px;max-width:920px}
+.internship-profile-copy .internship-profile-note{font-size:10px;color:#8390a0;margin-bottom:12px}
+.internship-profile-link{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:9px;background:var(--navy);color:#fff;text-decoration:none;font-size:11px;font-weight:700;transition:transform .18s,background .18s}
+.internship-profile-link:hover{background:#23496a;transform:translateY(-1px)}
+body.lang-en .internship-profile-copy{text-align:left;direction:ltr}
+body.lang-en .internship-profile-mark{font-family:Inter,sans-serif}
+@media(max-width:760px){.internship-profile-panel{padding:18px;gap:12px}.internship-profile-mark{width:36px;height:36px;flex-basis:36px}.internship-profile-copy>p{font-size:11px}}
+@media print{.internship-profile-panel{box-shadow:none;background:#fff!important;break-inside:avoid;border:1px solid #d9e1e9;border-inline-start:3px solid #16866d}.internship-profile-link{color:#172b49;background:#eef5f3!important;border:1px solid #cbded8}}

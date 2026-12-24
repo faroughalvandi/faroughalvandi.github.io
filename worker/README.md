@@ -29,3 +29,8 @@ npx wrangler deploy
 - `ALLOWED_ORIGIN` فقط `https://faroughalvandi.github.io` است.
 - محدودیت تلاش ورود در Worker «به‌صورت تقریبی» است؛ برای محدودیت قطعی یک Rate Limiting Rule در Cloudflare روی `/api/auth/login` بسازید.
 - Logout توکن را فقط از مرورگر پاک می‌کند؛ برای ابطال همهٔ نشست‌ها `SESSION_SECRET` را عوض کنید.
+
+
+### Internship interests content
+
+The Worker content allowlist includes `data/internship-interests.json`. The Admin panel section “علاقه‌مندی‌های تخصصی و شخصی برای کارآموزی” edits the Persian and English professional-interest areas and personal-interest lists. These values are served at `/resumes/internship-interests.html?lang=fa` and `?lang=en`.

@@ -1,0 +1,102 @@
+{
+  "fa": {
+    "title": "علاقه‌مندی‌های تخصصی و شخصی | معرفی برای فرصت‌های کارآموزی",
+    "subtitle": "حوزه‌های مورد علاقه برای یادگیری، آموزش و کسب تجربه عملی",
+    "intro": "در کنار فعالیت‌ها و مسیر فعلی‌ام در توسعه وب، توسعه نرم‌افزار و امنیت برنامه‌های تحت وب، علاقه‌مندم دانش خود را در حوزه زیرساخت فناوری اطلاعات، مدیریت سیستم‌ها، شبکه و امنیت تهاجمی نیز گسترش دهم. موارد زیر حوزه‌های مورد علاقه من برای یادگیری و کسب تجربه عملی، به‌ویژه در قالب کارآموزی و همکاری آموزشی زیر نظر افراد باتجربه هستند و به‌منزله ادعای سابقه شغلی یا تسلط تخصصی در همه این زمینه‌ها نیستند.",
+    "professional_heading": "علاقه‌مندی‌های تخصصی و حوزه‌های یادگیری",
+    "professional_interests": [
+      {
+        "title": "مدیریت سرورهای لینوکسی (Linux Server Administration)",
+        "description": "علاقه‌مند به یادگیری و تجربه عملی نصب، راه‌اندازی، پیکربندی و نگهداری توزیع‌های لینوکس؛ مدیریت کاربران و مجوزها، بسته‌ها و سرویس‌ها، کار با SSH و systemd، بررسی لاگ‌ها، پایش منابع، عیب‌یابی سرویس‌ها، پشتیبان‌گیری و اصول امن‌سازی سرورها."
+      },
+      {
+        "title": "مدیریت سرورهای ویندوزی (Windows Server Administration)",
+        "description": "علاقه‌مند به آشنایی عملی با نصب و مدیریت Windows Server، راه‌اندازی Active Directory و ساختار دامنه، مدیریت کاربران، گروه‌ها و OUها، Group Policy، سرویس‌های DNS و DHCP، اشتراک‌گذاری فایل، مجوزها، مدیریت دسترسی و نگهداری زیرساخت‌های سازمانی."
+      },
+      {
+        "title": "راه‌اندازی و پیکربندی تجهیزات Cisco (Cisco Networking)",
+        "description": "علاقه‌مند به پیکربندی و عیب‌یابی روترها و سوئیچ‌های سیسکو و کار با Cisco IOS؛ تنظیمات اولیه دستگاه، VLAN، پورت‌های Access و Trunk، مسیریابی بین VLANها، Static Routing و آشنایی با پروتکل‌های مسیریابی، ACL، NAT، Port Security، دسترسی مدیریتی امن از طریق SSH و پشتیبان‌گیری از پیکربندی‌ها."
+      },
+      {
+        "title": "شبکه‌های اکتیو و پسیو (Active & Passive Networking)",
+        "description": "در بخش پسیو: آشنایی و کسب تجربه در طراحی و اجرای کابل‌کشی ساخت‌یافته، کابل مسی و فیبر نوری، استانداردها، رک، پچ‌پنل، کیستون، پریز شبکه، لیبل‌گذاری، مدیریت کابل و تست اتصالات. در بخش اکتیو: نصب و پیکربندی سوئیچ، روتر، فایروال و Access Point، شبکه بی‌سیم، VLAN، تجهیزات PoE، پایش ارتباطات و عیب‌یابی شبکه."
+      },
+      {
+        "title": "پشتیبانی فناوری اطلاعات و Help Desk",
+        "description": "علاقه‌مند به پشتیبانی کاربران و عیب‌یابی مشکلات سخت‌افزاری و نرم‌افزاری، نصب و آماده‌سازی سیستم‌عامل و درایورها، رفع مشکلات شبکه و تجهیزات جانبی، پشتیبانی از چاپگرها و رایانه‌ها، پشتیبانی از راه دور، ثبت و پیگیری درخواست‌ها، مستندسازی راه‌حل‌ها و آشنایی با فرایندهای مدیریت خدمات فناوری اطلاعات."
+      },
+      {
+        "title": "اسمبل و آماده‌سازی سیستم‌های کامپیوتری (Computer Assembly & Deployment)",
+        "description": "علاقه‌مند به شناخت قطعات و سازگاری آن‌ها، انتخاب قطعات متناسب با نیاز، مونتاژ و ارتقای رایانه، نصب و تنظیم BIOS/UEFI، راه‌اندازی حافظه و ذخیره‌سازی، نصب سیستم‌عامل و درایورها، بررسی سلامت قطعات، تست پایداری و عملکرد و عیب‌یابی سخت‌افزاری."
+      },
+      {
+        "title": "امنیت تهاجمی و عملیات رد تیم (Red Team Operations)",
+        "description": "علاقه‌مند به یادگیری امنیت تهاجمی در آزمایشگاه‌ها و محدوده‌های دارای مجوز، شبیه‌سازی سناریوهای ارزیابی امنیت، شناسایی سطح حمله و مسیرهای احتمالی نفوذ، بررسی امنیت شبکه و Active Directory، و شناخت مفاهیمی مانند Initial Access، Privilege Escalation، Lateral Movement، Persistence، پایش و روش‌های شناسایی و مقابله دفاعی."
+      },
+      {
+        "title": "مجازی‌سازی و زیرساخت فناوری اطلاعات (Virtualization & IT Infrastructure)",
+        "description": "علاقه‌مند به راه‌اندازی محیط‌های آزمایشگاهی با ماشین‌های مجازی، آشنایی با Hypervisorها، تنظیم شبکه مجازی، Snapshot و Backup، مدیریت منابع، بررسی دسترس‌پذیری سرویس‌ها و آشنایی مقدماتی با زیرساخت‌های ابری و روش‌های افزایش پایداری و امنیت."
+      }
+    ],
+    "personal_heading": "علاقه‌مندی‌های شخصی",
+    "personal_interests": [
+      "نظم و انضباط فردی، برنامه‌ریزی و مدیریت زمان.",
+      "یادگیری مهارت‌های جدید و تلاش برای رشد و پیشرفت فردی.",
+      "علاقه‌مند به آموزش و انتقال مهارت‌ها و تجربیات به دیگران.",
+      "ورزش و فعالیت بدنی و حفظ سبک زندگی سالم.",
+      "تعامل و همکاری در محیط‌های پویا، دوستانه و گروهی.",
+      "تفریح، گردش، سفر و طبیعت‌گردی."
+    ],
+    "closing": "از فرصت یادگیری در یک تیم حرفه‌ای، مشارکت در فعالیت‌های واقعی، دریافت بازخورد و به‌اشتراک‌گذاری آموخته‌ها و تجربیات استقبال می‌کنم."
+  },
+  "en": {
+    "title": "Professional & Personal Interests | Internship Profile",
+    "subtitle": "Areas of interest for learning, training, and hands-on experience",
+    "intro": "Alongside my current work and learning path in web development, software development, and web application security, I am interested in expanding my knowledge of IT infrastructure, systems administration, networking, and offensive security. The areas below represent topics I would like to explore and gain practical experience in, particularly through an internship or a structured learning opportunity under the guidance of experienced professionals. They are interests and learning goals, not claims of professional employment or advanced proficiency in every listed area.",
+    "professional_heading": "Professional Interests & Learning Areas",
+    "professional_interests": [
+      {
+        "title": "Linux Server Administration",
+        "description": "Interested in gaining hands-on experience with Linux distribution installation, deployment, configuration, and maintenance; user and permission management, package and service administration, SSH and systemd, log analysis, resource monitoring, troubleshooting, backups, and server-hardening fundamentals."
+      },
+      {
+        "title": "Windows Server Administration",
+        "description": "Interested in practical exposure to Windows Server installation and administration, Active Directory and domain environments, users, groups and organizational units, Group Policy, DNS, DHCP, file sharing, permissions, access management, and enterprise infrastructure maintenance."
+      },
+      {
+        "title": "Cisco Networking",
+        "description": "Interested in configuring and troubleshooting Cisco routers and switches and working with Cisco IOS; initial device setup, VLANs, access and trunk ports, inter-VLAN routing, static routing and routing-protocol fundamentals, ACLs, NAT, port security, secure SSH management, and configuration backups."
+      },
+      {
+        "title": "Active & Passive Network Infrastructure",
+        "description": "Passive infrastructure: structured copper and fiber-optic cabling, cabling standards, racks, patch panels, keystone jacks, network outlets, labeling, cable management, and link testing. Active infrastructure: installation and configuration of switches, routers, firewalls, access points, wireless networks, VLANs, PoE devices, network monitoring, and troubleshooting."
+      },
+      {
+        "title": "IT Support & Help Desk",
+        "description": "Interested in end-user support and troubleshooting hardware and software issues, operating-system and driver installation, network and peripheral support, printer and workstation setup, remote assistance, ticket recording and follow-up, documenting solutions, and learning IT service-management workflows."
+      },
+      {
+        "title": "Computer Assembly & Deployment",
+        "description": "Interested in understanding hardware components and compatibility, selecting suitable parts, assembling and upgrading PCs, BIOS/UEFI setup, memory and storage configuration, operating-system and driver installation, hardware health checks, stability and performance testing, and diagnostics."
+      },
+      {
+        "title": "Red Team Operations & Offensive Security",
+        "description": "Interested in learning offensive security in authorized labs and defined scopes, security-assessment scenarios, attack-surface and potential attack-path discovery, network and Active Directory security, and concepts such as initial access, privilege escalation, lateral movement, persistence, monitoring, and defensive detection and response."
+      },
+      {
+        "title": "Virtualization & IT Infrastructure",
+        "description": "Interested in building lab environments with virtual machines, learning hypervisors and virtual networking, snapshots and backups, resource management, service availability, cloud-infrastructure fundamentals, and methods for improving infrastructure reliability and security."
+      }
+    ],
+    "personal_heading": "Personal Interests",
+    "personal_interests": [
+      "Personal discipline, planning, and effective time management.",
+      "Learning new skills and pursuing personal growth and development.",
+      "Teaching and sharing acquired skills and experience with others.",
+      "Sports, physical activity, and maintaining a healthy lifestyle.",
+      "Interaction and teamwork in dynamic, friendly environments.",
+      "Recreation, travel, and outdoor activities."
+    ],
+    "closing": "I welcome opportunities to learn within a professional team, contribute to practical tasks, receive constructive feedback, and share knowledge and experience with others."
+  }
+}

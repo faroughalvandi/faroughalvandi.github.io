@@ -27,6 +27,7 @@
   const resumeLanguageFields = () => [
     text('title', 'عنوان رزومه'), text('label', 'برچسب تخصصی'), text('subtitle', 'زیرعنوان'), area('summary', 'خلاصه حرفه‌ای'),
     stringItems('highlights', 'شایستگی‌های کلیدی'),
+    stringItems('personal_interests', 'علاقه‌مندی‌های شخصی (فقط موارد شخصی، نه علاقه‌مندی‌های تخصصی)'),
     list('experience', 'سوابق و فعالیت حرفه‌ای', item([
       text('role', 'عنوان نقش'), text('company', 'شرکت / نوع فعالیت'), text('date', 'بازه زمانی'), stringItems('bullets', 'شرح فعالیت‌ها')
     ], 'role', () => ({ role: '', company: '', date: '', bullets: [] })), { add: 'افزودن سابقه' }),
@@ -50,6 +51,10 @@
       obj('_meta', 'اطلاعات مشترک رزومه‌ها', [img('photo', 'تصویر رزومه', 'profile'), text('email', 'ایمیل', { ltr: true }), text('phone', 'تلفن', { ltr: true }), url('github', 'GitHub')])
     ]) },
     portfolio_en: { ic: 'EN', title: 'محتوای انگلیسی صفحه نمونه‌کارها', path: 'data/portfolio.en.json', raw: true, root: obj('v', '', []) },
+    'internship-interests': { ic: '✧', title: 'علاقه‌مندی‌های تخصصی و شخصی برای کارآموزی', root: obj('v', '', [
+      obj('fa', 'نسخه فارسی', [text('title', 'عنوان فارسی'), text('subtitle', 'زیرعنوان فارسی'), area('intro', 'معرفی فارسی'), text('professional_heading', 'عنوان علاقه‌مندی‌های تخصصی'), list('professional_interests', 'حوزه‌های تخصصی مورد علاقه', item([text('title', 'عنوان حوزه'), area('description', 'توضیحات حوزه')], 'title', () => ({ title: '', description: '' })), { add: 'افزودن حوزه تخصصی' }), text('personal_heading', 'عنوان علاقه‌مندی‌های شخصی'), stringItems('personal_interests', 'علاقه‌مندی‌های شخصی'), area('closing', 'متن پایانی')]),
+      obj('en', 'English version', [text('title', 'English title', { ltr: true }), text('subtitle', 'English subtitle', { ltr: true }), area('intro', 'English introduction', { ltr: true }), text('professional_heading', 'Professional interests heading', { ltr: true }), list('professional_interests', 'Professional interest areas', item([text('title', 'Area title', { ltr: true }), area('description', 'Area description', { ltr: true })], 'title', () => ({ title: '', description: '' })), { add: 'Add professional interest' }), text('personal_heading', 'Personal interests heading', { ltr: true }), stringItems('personal_interests', 'Personal interests'), area('closing', 'Closing text', { ltr: true })])
+    ]) },
     seo: { ic: '⌕', title: 'سئو و اطلاعات انتشار', root: obj('v', '', [
       url('site_url', 'آدرس اصلی سایت (Canonical base)', { help: 'برای نمونه https://faroughalvandi.github.io' }),
       text('site_name', 'نام وب‌سایت'), text('author', 'نام نویسنده'),
@@ -316,7 +321,7 @@
       for (const profile of ['developer','security','hybrid']) for (const lang of ['fa','en']) {
         if (!isObject(value?.[profile]?.[lang])) return `ساختار ${profile}.${lang} ناقص است.`;
         const item=value[profile][lang];
-        for (const field of ['highlights','experience','projects','findings','skills','courses','extras']) if (!Array.isArray(item[field])) return `فیلد ${profile}.${lang}.${field} باید آرایه باشد.`;
+        for (const field of ['highlights','personal_interests','experience','projects','findings','skills','courses','extras']) if (!Array.isArray(item[field])) return `فیلد ${profile}.${lang}.${field} باید آرایه باشد.`;
         if (!isString(item.title) || !item.title.trim()) return `عنوان رزومه ${profile}.${lang} نباید خالی باشد.`;
       }
       if (value._meta && !isObject(value._meta)) return 'اطلاعات مشترک رزومه معتبر نیست.';
@@ -331,6 +336,14 @@
         if (item.resume_profiles !== undefined) {
           if (!Array.isArray(item.resume_profiles) || item.resume_profiles.some(x => !['developer','security','hybrid'].includes(x))) return `resume_profiles در ${label} فقط می‌تواند developer، security یا hybrid باشد.`;
         }
+      }
+    }
+    if (key === 'internship-interests') {
+      for (const lang of ['fa','en']) {
+        const item = value?.[lang];
+        if (!isObject(item) || !isString(item.title) || !item.title.trim()) return `عنوان نسخه ${lang} در پروفایل کارآموزی الزامی است.`;
+        if (!Array.isArray(item.professional_interests) || !Array.isArray(item.personal_interests)) return `فهرست علاقه‌مندی‌های تخصصی و شخصی نسخه ${lang} باید آرایه باشد.`;
+        if (item.professional_interests.some(x => !isObject(x) || !isString(x.title) || !isString(x.description))) return `ساختار علاقه‌مندی‌های تخصصی نسخه ${lang} معتبر نیست.`;
       }
     }
     if (key === 'seo') {
@@ -472,7 +485,7 @@
       $('#fileMeta').textContent = CFG.local ? 'ذخیره‌سازی محلی · فایل قابل ویرایش روی همین رایانه' : (d.sha ? 'متصل به GitHub · شاخه ' + CFG.branch : (migrationNote ? 'محتوای قدیمی شناسایی شد' : 'فایل هنوز در مخزن ایجاد نشده'));
       rawMode = !!f.raw;
       $('#raw').hidden = !rawMode; $('#formRoot').hidden = rawMode; $('#rawToggle').hidden = rawMode; $('#clearSection').hidden = rawMode;
-      $('#hint').textContent = current === 'portfolio_en' ? 'محتوای انگلیسی صفحه portfolio.html در این ویرایشگر JSON نگهداری می‌شود. ساختار JSON باید معتبر باقی بماند؛ شناسه هر آیتم (id) را با داده فارسی متناظر هماهنگ نگه دارید.' : current === 'resumes' ? 'هر پروفایل را باز کنید؛ برای افزودن، ویرایش، جابه‌جایی و حذف سابقه، پروژه، گزارش و مهارت از دکمه‌های همان فهرست استفاده کنید. نمایش JSON خام نیز از دکمه بالا در دسترس است.' : current === 'seo' ? 'عنوان و توضیحات هر زبان، آدرس canonical و تصویر Open Graph را ویرایش کنید. بعد از ذخیره، داده SEO در فایل مستقل data/seo.json ثبت می‌شود.' : '';
+      $('#hint').textContent = current === 'portfolio_en' ? 'محتوای انگلیسی صفحه portfolio.html در این ویرایشگر JSON نگهداری می‌شود. ساختار JSON باید معتبر باقی بماند؛ شناسه هر آیتم (id) را با داده فارسی متناظر هماهنگ نگه دارید.' : current === 'resumes' ? 'هر پروفایل را باز کنید؛ برای افزودن، ویرایش، جابه‌جایی و حذف سوابق، پروژه‌ها، گزارش‌ها، مهارت‌ها و علاقه‌مندی‌های شخصی از فهرست‌های همان بخش استفاده کنید. نمایش JSON خام نیز از دکمه بالا در دسترس است.' : current === 'seo' ? 'عنوان و توضیحات هر زبان، آدرس canonical و تصویر Open Graph را ویرایش کنید. بعد از ذخیره، داده SEO در فایل مستقل data/seo.json ثبت می‌شود.' : '';
       $('#rawToggle').textContent = 'نمایش JSON خام';
       if (rawMode) $('#raw').value = JSON.stringify(stripNew(data), null, 2); else renderForm();
       refreshSize();

@@ -23,17 +23,5 @@
       "developer",
       "hybrid"
     ]
-  },
-  {
-    "icon": "⌁",
-    "title": "علاقه‌مندی‌های حرفه‌ای",
-    "text": "امنیت وب، مهندسی نرم‌افزار، معماری سامانه‌ها، توسعه وردپرس و شبکه.",
-    "id": "interests",
-    "title_en": "Professional Interests",
-    "text_en": "Web application security, software engineering, system architecture, WordPress development and networking.",
-    "resume_profiles": [
-      "developer",
-      "hybrid"
-    ]
   }
 ]

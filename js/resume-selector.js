@@ -49,6 +49,14 @@
   const switchPath = selectorPath || '/';
   if(faLink){faLink.href=switchPath+'?lang=fa';faLink.classList.toggle('active',fa);}
   if(enLink){enLink.href=switchPath+'?lang=en';enLink.classList.toggle('active',!fa);}
+  const internshipEyebrow=document.getElementById('internshipEyebrow');
+  const internshipTitle=document.getElementById('internshipTitle');
+  const internshipIntro=document.getElementById('internshipIntro');
+  const internshipLink=document.getElementById('internshipLink');
+  if(internshipEyebrow) internshipEyebrow.textContent=fa?'فرصت‌های کارآموزی':'INTERNSHIP OPPORTUNITIES';
+  if(internshipTitle) internshipTitle.textContent=fa?'علاقه‌مندی‌های تخصصی و شخصی':'Professional & Personal Interests';
+  if(internshipIntro) internshipIntro.textContent=fa?'معرفی جداگانه حوزه‌های مورد علاقه برای یادگیری و کسب تجربه عملی، همراه با علاقه‌مندی‌های شخصی.':'A separate profile of professional learning interests and personal interests for internship opportunities.';
+  if(internshipLink){internshipLink.href=`${base}resumes/internship-interests.html?lang=${lang}`;internshipLink.textContent=(fa?'مشاهده پروفایل علاقه‌مندی‌ها':'View Internship Interest Profile')+' ↗';}
   const cards=document.getElementById('resumeCards');
   if(cards){cards.replaceChildren(); copy.cards.forEach(c=>{
     const article=document.createElement('article'); article.className='resume-choice';
@@ -62,7 +70,8 @@
   const structured={"@context":"https://schema.org","@type":"CollectionPage","name":title,"description":desc,"url":canonical,"inLanguage":lang,"mainEntity":{"@type":"ItemList","itemListElement":[
     {"@type":"ListItem","position":1,"name":"Web Developer & WordPress Engineer","url":site+`/resumes/view.html?profile=developer&lang=${lang}`},
     {"@type":"ListItem","position":2,"name":"Web Application Penetration Tester","url":site+`/resumes/view.html?profile=security&lang=${lang}`},
-    {"@type":"ListItem","position":3,"name":"Software Developer & Security Researcher","url":site+`/resumes/view.html?profile=hybrid&lang=${lang}`}
+    {"@type":"ListItem","position":3,"name":"Software Developer & Security Researcher","url":site+`/resumes/view.html?profile=hybrid&lang=${lang}`},
+    {"@type":"ListItem","position":4,"name":fa?'علاقه‌مندی‌های تخصصی و شخصی برای کارآموزی':'Professional & Personal Interests for Internship Opportunities',"url":site+`/resumes/internship-interests.html?lang=${lang}`}
   ]}};
   let ld=document.getElementById('selector-jsonld'); if(!ld){ld=document.createElement('script');ld.id='selector-jsonld';ld.type='application/ld+json';document.head.append(ld);}  ld.textContent=JSON.stringify(structured);
   // SEO title, description and social preview remain editable from the admin panel.

@@ -18,7 +18,7 @@ const MAX_BODY = 6 * 1024 * 1024;
 const ALLOWED_CONTENT = new Set([
   'data/site.json', 'data/profile.json', 'data/wordpress.json', 'data/projects.json',
   'data/security.json', 'data/experience.json', 'data/skills.json', 'data/education.json',
-  'data/other.json', 'data/resumes.json', 'data/seo.json', 'data/portfolio.en.json'
+  'data/other.json', 'data/resumes.json', 'data/seo.json', 'data/portfolio.en.json', 'data/internship-interests.json'
 ]);
 const IMAGE_FOLDERS = new Set(['profile', 'projects', 'general', 'og']);
 const sessions = new Map();
@@ -107,9 +107,17 @@ function validateContent(rel, value) {
     for (const profile of ['developer', 'security', 'hybrid']) for (const lang of ['fa', 'en']) {
       const d = value[profile]?.[lang];
       if (!isObject(d) || typeof d.title !== 'string' || !d.title.trim()) return `عنوان و ساختار ${profile}.${lang} الزامی است.`;
-      for (const field of ['highlights', 'experience', 'projects', 'findings', 'skills', 'courses', 'extras']) if (!Array.isArray(d[field])) return `${profile}.${lang}.${field} باید آرایه باشد.`;
+      for (const field of ['highlights', 'personal_interests', 'experience', 'projects', 'findings', 'skills', 'courses', 'extras']) if (!Array.isArray(d[field])) return `${profile}.${lang}.${field} باید آرایه باشد.`;
     }
     if (value._meta && !isObject(value._meta)) return 'ساختار _meta معتبر نیست.';
+  }
+  if (name === 'internship-interests') {
+    for (const lang of ['fa', 'en']) {
+      const item = value[lang];
+      if (!isObject(item) || typeof item.title !== 'string' || !item.title.trim()) return `عنوان نسخه ${lang} در پروفایل کارآموزی الزامی است.`;
+      if (!Array.isArray(item.professional_interests) || !Array.isArray(item.personal_interests)) return `فهرست علاقه‌مندی‌های تخصصی و شخصی نسخه ${lang} باید آرایه باشد.`;
+      if (item.professional_interests.some(x => !isObject(x) || typeof x.title !== 'string' || typeof x.description !== 'string')) return `ساختار حوزه‌های تخصصی نسخه ${lang} معتبر نیست.`;
+    }
   }
   if (name === 'portfolio.en') {
     if (!isObject(value.site) || !isObject(value.profile) || !isObject(value.security) || !isObject(value.education)) return 'ساختار ترجمه انگلیسی صفحه نمونه‌کار ناقص است.';

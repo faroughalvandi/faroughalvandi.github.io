@@ -60,4 +60,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://faroughalvandi.github.io/resumes/view.html?profile=hybrid&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://faroughalvandi.github.io/resumes/view.html?profile=hybrid&amp;lang=en"/>
   </url>
+  <url>
+    <loc>https://faroughalvandi.github.io/resumes/internship-interests.html?lang=fa</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://faroughalvandi.github.io/resumes/internship-interests.html?lang=fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faroughalvandi.github.io/resumes/internship-interests.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faroughalvandi.github.io/resumes/internship-interests.html?lang=en"/>
+  </url>
+  <url>
+    <loc>https://faroughalvandi.github.io/resumes/internship-interests.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://faroughalvandi.github.io/resumes/internship-interests.html?lang=fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faroughalvandi.github.io/resumes/internship-interests.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faroughalvandi.github.io/resumes/internship-interests.html?lang=en"/>
+  </url>
 </urlset>

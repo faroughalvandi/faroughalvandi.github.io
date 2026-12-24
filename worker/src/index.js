@@ -2,7 +2,7 @@
 // Auth: password -> HMAC-signed 1h bearer token. Writes go to GitHub via a fine-grained token kept as a Worker secret.
 const REPO = "faroughalvandi/faroughalvandi.github.io";
 const BRANCH = "main";
-const FILES = new Set(["site", "profile", "wordpress", "projects", "security", "experience", "skills", "education", "other", "resumes", "seo", "portfolio.en"].map(n => `data/${n}.json`));
+const FILES = new Set(["site", "profile", "wordpress", "projects", "security", "experience", "skills", "education", "other", "resumes", "seo", "portfolio.en", "internship-interests"].map(n => `data/${n}.json`));
 const IMG_FOLDERS = new Set(["profile", "projects", "general", "og"]);
 const MAX_IMAGE_BYTES = 4 * 1024 * 1024;
 const MAX_JSON_BYTES = 250000;
@@ -115,10 +115,18 @@ function validate(path, c) {
       for (const lang of ["fa", "en"]) {
         const d = c[profile]?.[lang];
         if (!isObj(d) || typeof d.title !== "string" || !d.title.trim()) return `resumes.json: ${profile}.${lang} title is required`;
-        for (const field of ["highlights", "experience", "projects", "findings", "skills", "courses", "extras"]) if (!isArr(d[field])) return `resumes.json: ${profile}.${lang}.${field} must be an array`;
+        for (const field of ["highlights", "personal_interests", "experience", "projects", "findings", "skills", "courses", "extras"]) if (!isArr(d[field])) return `resumes.json: ${profile}.${lang}.${field} must be an array`;
       }
     }
     if (c._meta && !isObj(c._meta)) return "resumes.json: _meta must be an object";
+  }
+  if (name === "internship-interests") {
+    for (const lang of ["fa", "en"]) {
+      const item = c[lang];
+      if (!isObj(item) || typeof item.title !== "string" || !item.title.trim()) return `internship-interests.json: ${lang}.title is required`;
+      if (!isArr(item.professional_interests) || !isArr(item.personal_interests)) return `internship-interests.json: ${lang} interest lists must be arrays`;
+      if (item.professional_interests.some(x => !isObj(x) || typeof x.title !== "string" || typeof x.description !== "string")) return `internship-interests.json: invalid professional interest item in ${lang}`;
+    }
   }
   if (name === "seo") {
     if (typeof c.site_url !== "string" || !/^https:\/\//i.test(c.site_url)) return "seo.json: site_url must start with https://";
