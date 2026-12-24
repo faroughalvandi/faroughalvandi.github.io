@@ -17,7 +17,7 @@
 
 /* Portfolio profile image: larger rectangular crop for clearer identification. */
 .profile-photo {
-  width: min(80%, 188px);
+  width: min(80%, 165px);
   height: auto;
   aspect-ratio: 3 / 4;
   flex: 0 0 auto;
