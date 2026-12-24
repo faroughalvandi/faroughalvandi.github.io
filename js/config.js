@@ -1,11 +1,14 @@
-// The local editor is enabled only on localhost. On the public site, enter the deployed
-// Cloudflare Worker URL in the login form, or set it below after deploying the Worker.
+// Portfolio Admin Configuration
 (() => {
   const host = window.location.hostname;
-  const isLocal = host === '127.0.0.1' || host === 'localhost' || host === '::1';
+  const isLocal =
+    host === '127.0.0.1' ||
+    host === 'localhost' ||
+    host === '::1';
+
   window.ADMIN_CONFIG = {
     local: isLocal,
-    api: '',
+    api: 'https://farough-portfolio-admin.faroughalvandi.workers.dev',
     repo: 'faroughalvandi/faroughalvandi.github.io',
     branch: 'main'
   };
