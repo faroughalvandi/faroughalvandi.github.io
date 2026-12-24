@@ -105,3 +105,574 @@ body {
 .media-root {
     overflow: visible;
 }
+/* =========================================
+   ADMIN RESPONSIVE DESIGN
+   Desktop / Tablet / Mobile
+========================================= */
+
+/* Global layout */
+html {
+    min-height: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+button,
+input,
+textarea,
+select {
+    max-width: 100%;
+}
+
+.app {
+    min-height: 100vh;
+    height: auto;
+    overflow: visible;
+}
+
+.main {
+    min-width: 0;
+    min-height: 100vh;
+    height: auto;
+    overflow: visible;
+    padding-bottom: 60px;
+}
+
+/* Sidebar desktop */
+.sidebar {
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #526782 #14243c;
+    z-index: 20;
+}
+
+.sidebar nav button {
+    white-space: nowrap;
+    transition: background .2s ease;
+}
+
+/* Main content */
+.editor-card {
+    min-width: 0;
+    width: 100%;
+}
+
+.editor-head,
+.editor-tools,
+.editor-foot {
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.form-root,
+.media-root,
+.grp-body {
+    min-width: 0;
+}
+
+.fld {
+    min-width: 0;
+}
+
+.fld input,
+.fld textarea,
+.fld select {
+    width: 100%;
+    min-width: 0;
+}
+
+.cols2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.raw,
+.editor-card textarea {
+    max-width: calc(100% - 44px);
+}
+
+/* Images */
+.img-field {
+    min-width: 0;
+}
+
+.img-field .ctl {
+    min-width: 0;
+}
+
+.img-field input {
+    width: 100%;
+}
+
+/* Media library */
+.media-grid {
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(145px, 1fr)
+    );
+}
+
+.mcard {
+    min-width: 0;
+}
+
+.mcard img {
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Modal */
+.modal {
+    overflow-y: auto;
+}
+
+.modal-box {
+    width: min(860px, 100%);
+    max-height: 90vh;
+    max-height: 90dvh;
+    overflow-y: auto;
+}
+
+.modal-head {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        min-height: auto;
+        height: auto;
+        padding: 16px;
+    }
+
+    .brand {
+        display: inline-block;
+        padding: 0 8px;
+    }
+
+    .side-title {
+        display: block;
+        margin: 15px 8px 10px;
+    }
+
+    .sidebar nav {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 8px;
+        margin: 0;
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding: 4px 0 12px;
+        scrollbar-width: thin;
+    }
+
+    .sidebar nav button {
+        display: flex;
+        flex: 0 0 auto;
+        justify-content: center;
+        white-space: nowrap;
+        padding: 11px 14px;
+    }
+
+    .sidebar nav button span {
+        display: inline !important;
+    }
+
+    .sidebar nav button.active {
+        box-shadow: inset 0 -3px #72a8ed;
+    }
+
+    .side-bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 5px;
+        padding: 13px 8px 5px;
+    }
+
+    .side-bottom a,
+    .side-bottom button {
+        display: block;
+    }
+
+    .main {
+        margin: 0 !important;
+        width: 100%;
+        max-width: none;
+        padding: 24px;
+        min-height: auto;
+    }
+
+    .app {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .top {
+        flex-wrap: wrap;
+    }
+
+    .editor-card {
+        margin-bottom: 18px;
+    }
+
+    .welcome {
+        margin-top: 20px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .main {
+        padding: 15px 12px 45px;
+    }
+
+    .sidebar {
+        padding: 13px 12px;
+    }
+
+    .logo,
+    .brand {
+        font-size: 25px;
+    }
+
+    .side-title {
+        font-size: 10px;
+        margin-top: 12px;
+    }
+
+    .sidebar nav {
+        gap: 6px;
+    }
+
+    .sidebar nav button {
+        font-size: 11px;
+        padding: 10px 12px;
+        border-radius: 8px;
+    }
+
+    .sidebar nav button .ic {
+        width: auto;
+    }
+
+    .side-bottom {
+        gap: 10px;
+        flex-wrap: wrap;
+        font-size: 11px;
+    }
+
+    /* Header */
+    .top {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .top h1 {
+        font-size: 19px;
+        line-height: 1.7;
+    }
+
+    .top-actions {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .top-actions button {
+        font-size: 10px;
+        padding: 9px 10px;
+    }
+
+    /* Welcome */
+    .welcome {
+        padding: 17px;
+        border-radius: 12px;
+        gap: 10px;
+    }
+
+    .welcome h2 {
+        font-size: 16px;
+    }
+
+    .welcome p {
+        font-size: 11px;
+        line-height: 1.9;
+    }
+
+    .welcome-icon {
+        display: none;
+    }
+
+    /* Editor */
+    .editor-card {
+        border-radius: 11px;
+    }
+
+    .editor-head {
+        padding: 14px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .editor-head h3 {
+        font-size: 14px;
+    }
+
+    .editor-tools {
+        padding: 13px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .editor-tools > span {
+        max-width: 100%;
+    }
+
+    .editor-tools > div {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        gap: 7px;
+    }
+
+    .editor-tools > div button {
+        width: 100%;
+        min-height: 42px;
+        font-size: 10px;
+        padding: 8px 5px;
+    }
+
+    .editor-tools > div .save {
+        grid-column: 1 / -1;
+    }
+
+    .editor-foot {
+        padding: 12px;
+        line-height: 1.8;
+    }
+
+    /* Form fields */
+    .form-root {
+        padding: 10px 12px 18px;
+    }
+
+    .cols2 {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 11px;
+    }
+
+    fieldset.grp {
+        padding: 12px;
+    }
+
+    .fld input,
+    .fld select,
+    .fld textarea {
+        font-size: 13px;
+        padding: 12px;
+    }
+
+    /* Repeater */
+    .item-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 4px;
+    }
+
+    .item-actions {
+        justify-content: flex-end;
+        flex-wrap: wrap;
+    }
+
+    .item > summary {
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    .item > summary .row {
+        margin-right: auto;
+    }
+
+    .prim-item {
+        flex-direction: column;
+    }
+
+    .prim-item > .fld {
+        width: 100%;
+    }
+
+    /* Images */
+    .img-field {
+        grid-template-columns: 90px minmax(0, 1fr);
+        gap: 9px;
+    }
+
+    .img-prev {
+        width: 90px;
+        height: 75px;
+    }
+
+    .img-field .ctl .row {
+        flex-wrap: wrap;
+    }
+
+    .img-field .ctl .row button {
+        flex: 1 1 auto;
+    }
+
+    /* Media library */
+    .media-root {
+        padding: 12px;
+        gap: 16px;
+    }
+
+    .media-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .mcard img {
+        height: 100px;
+    }
+
+    .mcard .acts {
+        flex-wrap: wrap;
+    }
+
+    .media-bar {
+        align-items: stretch;
+    }
+
+    .media-bar button {
+        flex: 1 1 auto;
+    }
+
+    /* JSON editor */
+    .raw,
+    .editor-card textarea {
+        width: calc(100% - 24px);
+        max-width: calc(100% - 24px);
+        margin: 6px 12px;
+        height: 380px;
+        padding: 12px;
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    /* Security note */
+    .bottom-note {
+        flex-direction: column;
+        gap: 7px;
+        line-height: 1.9;
+        padding: 13px;
+    }
+
+    /* Modal */
+    .modal {
+        padding: 8px;
+        place-items: start center;
+    }
+
+    .modal-box {
+        width: 100%;
+        max-height: calc(100dvh - 16px);
+        border-radius: 12px;
+    }
+
+    .modal-head {
+        padding: 12px;
+    }
+
+    .modal-head h3 {
+        font-size: 13px;
+    }
+
+    .login-card {
+        padding: 25px 19px;
+        border-radius: 16px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .main {
+        padding-left: 9px;
+        padding-right: 9px;
+    }
+
+    .top h1 {
+        font-size: 17px;
+    }
+
+    .top-actions {
+        flex-wrap: wrap;
+    }
+
+    .editor-tools > div {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .editor-tools > div .save {
+        grid-column: auto;
+    }
+
+    .media-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .img-field {
+        grid-template-columns: 1fr;
+    }
+
+    .img-prev {
+        width: 100%;
+        height: 130px;
+    }
+}
+
+/* Better keyboard focus */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid #78a8e8;
+    outline-offset: 2px;
+}
+
+/* Touch-friendly controls */
+@media (hover: none) {
+    button,
+    .sidebar nav button,
+    .mini {
+        min-height: 38px;
+    }
+}
