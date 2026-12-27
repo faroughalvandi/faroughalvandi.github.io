@@ -44,7 +44,7 @@
   ];
   const SECTION_IDS = [['about', 'درباره من'], ['wordpress', 'توسعه وردپرس'], ['projects', 'پروژه‌ها'], ['security', 'پژوهش امنیتی'], ['experience', 'سوابق'], ['skills', 'مهارت‌ها'], ['education', 'تحصیلات'], ['other', 'دستاوردها'], ['contact', 'ارتباط']];
   const FILES = {
-    resumes: { ic: '▤', title: 'سه رزومه تخصصی فارسی و انگلیسی', root: obj('v', '', [
+    resumes: { ic: '▤', title: 'چهار رزومه تخصصی فارسی و انگلیسی', root: obj('v', '', [
       obj('developer', 'رزومه توسعه‌دهنده وب', [obj('fa', 'نسخه فارسی', resumeLanguageFields()), obj('en', 'English version', resumeLanguageFields())]),
       obj('security', 'رزومه متخصص امنیت وب', [obj('fa', 'نسخه فارسی', resumeLanguageFields()), obj('en', 'English version', resumeLanguageFields())]),
       obj('hybrid', 'رزومه ترکیبی توسعه و امنیت', [obj('fa', 'نسخه فارسی', resumeLanguageFields()), obj('en', 'English version', resumeLanguageFields())]),

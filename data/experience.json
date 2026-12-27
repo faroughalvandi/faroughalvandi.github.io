@@ -24,5 +24,17 @@
       "developer",
       "hybrid"
     ]
+  },
+  {
+    "id": "it-support-network-setup",
+    "title": "پشتیبانی فناوری اطلاعات و راه‌اندازی شبکه",
+    "period": "فعالیت پروژه‌ای در سه سازمان کوچک",
+    "description": "راه‌اندازی و آماده‌سازی پرینترها، نصب و پیکربندی پرینترهای شبکه، برقراری اتصال پرینترها با رایانه‌های کاربران و راه‌اندازی و تنظیم شبکه در سه سازمان کوچک؛ همراه با عیب‌یابی اولیه مشکلات اتصال و دسترسی.",
+    "title_en": "IT Support & Network Setup",
+    "period_en": "Project-based work across three small organizations",
+    "description_en": "Set up and configured printers and network printers, connected printers to users’ computers, and established and configured local networks across three small organizations, including basic troubleshooting of connectivity and access issues.",
+    "resume_profiles": [
+      "infrastructure"
+    ]
   }
 ]

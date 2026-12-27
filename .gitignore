@@ -1,30 +1,8 @@
-# Dependencies
-node_modules/
-worker/node_modules/
-
-# Local environment and secrets
-.env
-.env.*
-!.env.example
-worker/.dev.vars
-worker/.env
-worker/.env.*
-!worker/.dev.vars.example
+# Local admin secrets and editor backups
 .local-admin-password
 .local-backups/
-
-# Cloudflare local state
-.wrangler/
-worker/.wrangler/
-
-# Logs and temporary files
-*.log
-npm-debug.log*
-*.tmp
+.env
+.env.*
+!worker/.dev.vars.example
+node_modules/
 *.tmp-*
-
-# OS / editor files
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/

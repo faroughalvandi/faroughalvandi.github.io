@@ -62,25 +62,24 @@
   "profile": {
     "name_fa": "Farough Alvandi",
     "name_en": "Farough Alvandi",
-    "headline": "Web Application Security Specialist · Web Developer · WordPress Engineer",
-    "tagline": "Building practical software products, developing custom web systems and assessing the security of web applications.",
+    "headline": "Web Application Security Specialist, Software Developer & WordPress Developer",
+    "tagline": "I work in web application security and software development. My focus is on assessing web applications, identifying vulnerabilities, designing and developing web-based systems, and building custom WordPress plugins and themes. I am interested in modular architecture, administration dashboards, multi-role portals, user experience design and implementing practical features.",
     "roles": [
       {
-        "fa": "Web Application Security",
-        "en": "Security Research & Bug Bounty"
+        "fa": "Web Application Security Specialist",
+        "en": "Web Application Security"
       },
       {
-        "fa": "Web Application Development",
-        "en": "Custom Software & Web Systems"
+        "fa": "Web Application Developer",
+        "en": "Web Application Development"
       },
       {
-        "fa": "WordPress Engineering",
+        "fa": "WordPress Developer",
         "en": "Custom Plugins & Themes"
       }
     ],
     "about": [
-      "I work across web application security and software development. My focus includes assessing web applications, identifying and responsibly reporting vulnerabilities, building web-based systems, and developing custom WordPress plugins and themes.",
-      "In software projects, I value modular architecture, maintainable code, administration dashboards, multi-role portals and practical operational workflows. My goal is to build reliable solutions that address real user and business needs."
+      "I work in web application security and software development. My focus is on assessing web applications, identifying vulnerabilities, designing and developing web-based systems, and building custom WordPress plugins and themes. I am interested in modular architecture, administration dashboards, multi-role portals, user experience design and implementing practical features."
     ]
   },
   "wordpress": [
@@ -169,6 +168,12 @@
       "title": "Independent Web & WordPress Developer",
       "period": "Independent / Project-Based Work",
       "description": "Designs and develops custom WordPress plugins, dedicated themes, web applications, administration dashboards and multi-role user portals."
+    },
+    {
+      "id": "it-support-network-setup",
+      "title": "IT Support & Network Setup",
+      "period": "Project-based work across three small organizations",
+      "description": "Set up and configured printers and network printers, connected printers to users’ computers, and established and configured local networks across three small organizations, including basic troubleshooting of connectivity and access issues."
     }
   ],
   "skills": [
