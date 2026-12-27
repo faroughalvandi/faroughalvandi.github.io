@@ -99,14 +99,14 @@
       list('findings', 'گزارش‌ها', item([text('id', 'شناسه ثابت (برای همگام‌سازی)', { ltr: true }), text('title', 'عنوان آسیب‌پذیری', { ltr: true }), text('title_en', 'Finding title (English)', { ltr: true }), text('organization', 'سازمان / پلتفرم'), text('organization_en', 'Organization (English)', { ltr: true }), sel('severity', 'شدت', [['پایین', 'پایین'], ['متوسط', 'متوسط'], ['بالا', 'بالا'], ['بحرانی', 'بحرانی']]), text('severity_en', 'Severity (English)', { ltr: true }), text('date', 'تاریخ'), text('date_en', 'Date (English)', { ltr: true }), area('description', 'توضیح فارسی'), area('description_en', 'Description (English)', { ltr: true })], 'title', () => ({ id: 'finding-' + Date.now().toString(36), title: '', title_en: '', organization: '', organization_en: '', severity: 'پایین', severity_en: 'Low', date: '', date_en: '', description: '', description_en: '' })), { add: 'افزودن گزارش' }),
       text('platforms_label', 'عنوان ردیف پلتفرم‌ها'), lines('platforms', 'پلتفرم‌های باگ‌بانتی')
     ]) },
-    experience: { ic: '◷', title: 'سوابق حرفه‌ای', root: list('v', '', item([text('id', 'شناسه ثابت (برای همگام‌سازی)', { ltr: true }), text('title', 'عنوان شغلی فارسی'), text('title_en', 'Role title (English)', { ltr: true }), text('period', 'بازه زمانی فارسی'), text('period_en', 'Period (English)', { ltr: true }), area('description', 'توضیح فارسی'), area('description_en', 'Description (English)', { ltr: true }), lines('resume_profiles', 'نمایش در رزومه‌ها (developer / security / hybrid)', { ltr: true })], 'title', () => ({ id: 'experience-' + Date.now().toString(36), title: '', title_en: '', period: '', period_en: '', description: '', description_en: '', resume_profiles: ['developer','hybrid'] })), { add: 'افزودن سابقه' }) },
+    experience: { ic: '◷', title: 'سوابق حرفه‌ای', root: list('v', '', item([text('id', 'شناسه ثابت (برای همگام‌سازی)', { ltr: true }), text('title', 'عنوان شغلی فارسی'), text('title_en', 'Role title (English)', { ltr: true }), text('period', 'بازه زمانی فارسی'), text('period_en', 'Period (English)', { ltr: true }), area('description', 'توضیح فارسی'), area('description_en', 'Description (English)', { ltr: true }), lines('resume_profiles', 'نمایش در رزومه‌ها (developer / security / hybrid / infrastructure)', { ltr: true })], 'title', () => ({ id: 'experience-' + Date.now().toString(36), title: '', title_en: '', period: '', period_en: '', description: '', description_en: '', resume_profiles: ['developer','hybrid'] })), { add: 'افزودن سابقه' }) },
     skills: { ic: '⚒', title: 'مهارت‌ها', root: list('v', '', item([text('id', 'شناسه ثابت', { ltr: true }), text('category', 'دسته‌بندی فارسی'), text('category_en', 'Category (English)', { ltr: true }), lines('items', 'مهارت‌ها', { ltr: true })], 'category', () => ({ id: 'skill-' + Date.now().toString(36), category: '', category_en: '', items: [] })), { add: 'افزودن دسته' }) },
     education: { ic: '▤', title: 'تحصیلات و دوره‌ها', root: obj('v', '', [
       // Keep the public site's established flat education schema (degree/institution/period).
       text('degree', 'مدرک تحصیلی'), text('degree_en', 'Degree (English)', { ltr: true }), text('institution', 'دانشگاه / موسسه'), text('institution_en', 'Institution (English)', { ltr: true }), text('period', 'بازه زمانی'), text('period_en', 'Period (English)', { ltr: true }),
       obj('course', 'دوره آموزشی', [text('title', 'عنوان دوره'), text('title_en', 'Course title (English)', { ltr: true }), text('provider', 'برگزارکننده'), text('provider_en', 'Provider (English)', { ltr: true }), text('date', 'تاریخ'), text('date_en', 'Date (English)', { ltr: true }), url('url', 'لینک گواهینامه')])
     ]) },
-    other: { ic: '✦', title: 'دستاوردها و فعالیت‌ها', root: list('v', '', item([text('id', 'شناسه ثابت (برای همگام‌سازی)', { ltr: true }), text('icon', 'آیکون (یک نماد)', { ltr: true }), text('title', 'عنوان فارسی'), text('title_en', 'Title (English)', { ltr: true }), area('text', 'توضیح فارسی'), area('text_en', 'Description (English)', { ltr: true }), lines('resume_profiles', 'نمایش در رزومه‌ها (developer / security / hybrid)', { ltr: true })], 'title', () => ({ id: 'other-' + Date.now().toString(36), icon: '✦', title: '', title_en: '', text: '', text_en: '', resume_profiles: ['developer','hybrid'] })), { add: 'افزودن کارت' }) },
+    other: { ic: '✦', title: 'دستاوردها و فعالیت‌ها', root: list('v', '', item([text('id', 'شناسه ثابت (برای همگام‌سازی)', { ltr: true }), text('icon', 'آیکون (یک نماد)', { ltr: true }), text('title', 'عنوان فارسی'), text('title_en', 'Title (English)', { ltr: true }), area('text', 'توضیح فارسی'), area('text_en', 'Description (English)', { ltr: true }), lines('resume_profiles', 'نمایش در رزومه‌ها (developer / security / hybrid / infrastructure)', { ltr: true })], 'title', () => ({ id: 'other-' + Date.now().toString(36), icon: '✦', title: '', title_en: '', text: '', text_en: '', resume_profiles: ['developer','hybrid'] })), { add: 'افزودن کارت' }) },
     media: { ic: '🖼', title: 'کتابخانه تصاویر', media: true },
   };
   const FOLDERS = [['profile', 'تصویر پروفایل', 800], ['projects', 'تصاویر پروژه‌ها', 1600], ['general', 'سایر تصاویر', 1600], ['og', 'تصاویر SEO و اشتراک‌گذاری', 1600]];
@@ -318,7 +318,7 @@
     if (!isObject(value) && key !== 'projects' && key !== 'wordpress' && key !== 'experience' && key !== 'skills' && key !== 'other') return 'ساختار اصلی فایل باید یک شیء JSON باشد.';
     if (['projects','wordpress','experience','skills','other'].includes(key) && !Array.isArray(value)) return 'ساختار اصلی این بخش باید آرایه JSON باشد.';
     if (key === 'resumes') {
-      for (const profile of ['developer','security','hybrid']) for (const lang of ['fa','en']) {
+      for (const profile of ['developer','security','hybrid','infrastructure']) for (const lang of ['fa','en']) {
         if (!isObject(value?.[profile]?.[lang])) return `ساختار ${profile}.${lang} ناقص است.`;
         const item=value[profile][lang];
         for (const field of ['highlights','personal_interests','experience','projects','findings','skills','courses','extras']) if (!Array.isArray(item[field])) return `فیلد ${profile}.${lang}.${field} باید آرایه باشد.`;
@@ -334,7 +334,7 @@
         if (ids.has(item.id)) return `شناسه تکراری «${item.id}» در ${label} وجود دارد.`;
         ids.add(item.id);
         if (item.resume_profiles !== undefined) {
-          if (!Array.isArray(item.resume_profiles) || item.resume_profiles.some(x => !['developer','security','hybrid'].includes(x))) return `resume_profiles در ${label} فقط می‌تواند developer، security یا hybrid باشد.`;
+          if (!Array.isArray(item.resume_profiles) || item.resume_profiles.some(x => !['developer','security','hybrid','infrastructure'].includes(x))) return `resume_profiles در ${label} فقط می‌تواند developer، security، hybrid یا infrastructure باشد.`;
         }
       }
     }

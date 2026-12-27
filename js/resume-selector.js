@@ -15,7 +15,7 @@
     node.content = value;
   };
   const title = fa ? 'فاروق الوندی | رزومه‌های تخصصی توسعه وب و امنیت وب' : 'Farough Alvandi | Web Development & Application Security Resumes';
-  const desc = fa ? 'سه رزومه تخصصی فاروق الوندی برای فرصت‌های توسعه وب و وردپرس، تست نفوذ برنامه‌های تحت وب و توسعه نرم‌افزار همراه با امنیت.' : 'Explore three role-focused resumes by Farough Alvandi: Web Development & WordPress Engineering, Web Application Penetration Testing, and Software Development & Security Research.';
+  const desc = fa ? 'چهار رزومه تخصصی فاروق الوندی برای فرصت‌های توسعه وب و وردپرس، تست نفوذ برنامه‌های تحت وب و توسعه نرم‌افزار همراه با امنیت.' : 'Explore four role-focused resumes by Farough Alvandi: Web Development & WordPress Engineering, Web Application Penetration Testing, and Software Development & Security Research.';
   document.title = title;
   setMeta('description', desc);
   setMeta('og:type','website','property'); setMeta('og:site_name','Farough Alvandi','property'); setMeta('og:locale', fa ? 'fa_IR' : 'en_US','property');
@@ -31,14 +31,16 @@
     cards:[
       ['01','توسعه‌دهنده وب و مهندس وردپرس','مناسب فرصت‌های توسعه وب، PHP، WordPress، ساخت افزونه و قالب و توسعه سامانه‌های اختصاصی.',['WordPress','PHP','JavaScript','Django'],'مشاهده رزومه توسعه وب','developer'],
       ['02','متخصص تست نفوذ برنامه‌های تحت وب','مناسب موقعیت‌های Web Pentester، Application Security، Bug Bounty و ارزیابی امنیت API.',['Web Pentest','Burp Suite','OWASP','API Security'],'مشاهده رزومه امنیت','security'],
-      ['03','توسعه‌دهنده نرم‌افزار و پژوهشگر امنیت','نسخه ترکیبی برای فرصت‌هایی که توسعه نرم‌افزار، مهندسی وب و امنیت برنامه‌ها را هم‌زمان می‌خواهند.',['Software Engineering','Web Security','WordPress','Python'],'مشاهده رزومه ترکیبی','hybrid']
+      ['03','توسعه‌دهنده نرم‌افزار و پژوهشگر امنیت','نسخه ترکیبی برای فرصت‌هایی که توسعه نرم‌افزار، مهندسی وب و امنیت برنامه‌ها را هم‌زمان می‌خواهند.',['Software Engineering','Web Security','WordPress','Python'],'مشاهده رزومه ترکیبی','hybrid'],
+      ['04','پشتیبانی فناوری اطلاعات و زیرساخت شبکه','مناسب فرصت‌های IT Support، Help Desk، پشتیبانی سیستم‌ها و شبکه‌های اکتیو و پسیو.',['IT Support','Help Desk','Active Networking','Passive Networking'],'مشاهده رزومه پشتیبانی IT و شبکه','infrastructure']
     ], footer:'فاروق الوندی · توسعه وب، مهندسی نرم‌افزار و امنیت برنامه‌های تحت وب'
   } : {
     eyebrow:'TARGETED PROFESSIONAL RESUMES', title:'Choose a Resume for the Role', intro:'Select the profile that best matches the opportunity. Each resume is available in Persian and English and can be printed or saved as PDF.',
     cards:[
       ['01','Web Developer & WordPress Engineer','For web development, PHP, WordPress plugin and theme engineering, and custom web applications.',['WordPress','PHP','JavaScript','Django'],'View Web Development Resume','developer'],
       ['02','Web Application Penetration Tester','For web pentesting, application security, bug bounty and API security assessment roles.',['Web Pentest','Burp Suite','OWASP','API Security'],'View Security Resume','security'],
-      ['03','Software Developer & Security Researcher','A combined profile for roles requiring software development, web engineering and practical application-security awareness.',['Software Engineering','Web Security','WordPress','Python'],'View Combined Resume','hybrid']
+      ['03','Software Developer & Security Researcher','A combined profile for roles requiring software development, web engineering and practical application-security awareness.',['Software Engineering','Web Security','WordPress','Python'],'View Combined Resume','hybrid'],
+      ['04','IT Support & Network Infrastructure Specialist','For IT Support, Help Desk, computer systems support, and active and passive networking opportunities.',['IT Support','Help Desk','Active Networking','Passive Networking'],'View IT & Networking Resume','infrastructure']
     ], footer:'Farough Alvandi · Web Development, Software Engineering & Application Security'
   };
   const eyebrow=document.getElementById('eyebrow'); if(eyebrow) eyebrow.textContent=copy.eyebrow;

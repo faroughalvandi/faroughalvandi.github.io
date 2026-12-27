@@ -140,7 +140,7 @@ function validateContent(rel, value) {
       if (!isObject(item) || typeof item.id !== 'string' || !item.id.trim()) return `هر مورد در ${label} باید شناسه ثابت (id) داشته باشد.`;
       if (ids.has(item.id)) return `شناسه تکراری «${item.id}» در ${label} وجود دارد.`;
       ids.add(item.id);
-      if (item.resume_profiles !== undefined && (!Array.isArray(item.resume_profiles) || item.resume_profiles.some(x => !['developer','security','hybrid'].includes(x)))) return `resume_profiles در ${label} معتبر نیست.`;
+      if (item.resume_profiles !== undefined && (!Array.isArray(item.resume_profiles) || item.resume_profiles.some(x => !['developer','security','hybrid','infrastructure'].includes(x)))) return `resume_profiles در ${label} معتبر نیست.`;
     }
   }
   if (name === 'security') for (const finding of value.findings) if (finding.severity && !['بحرانی', 'بالا', 'متوسط', 'پایین'].includes(finding.severity)) return 'شدت گزارش امنیتی معتبر نیست.';

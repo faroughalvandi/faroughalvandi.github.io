@@ -111,7 +111,7 @@ function validate(path, c) {
   if (name === "profile" && (!isArr(c.roles) || !isArr(c.about))) return "profile: roles and about must be lists";
   if (name === "security" && !isArr(c.findings)) return "security: findings must be a list";
   if (name === "resumes") {
-    for (const profile of ["developer", "security", "hybrid"]) {
+    for (const profile of ["developer", "security", "hybrid", "infrastructure"]) {
       for (const lang of ["fa", "en"]) {
         const d = c[profile]?.[lang];
         if (!isObj(d) || typeof d.title !== "string" || !d.title.trim()) return `resumes.json: ${profile}.${lang} title is required`;

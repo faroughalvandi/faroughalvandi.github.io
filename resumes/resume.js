@@ -1,7 +1,7 @@
 (async () => {
   try {
   const params = new URLSearchParams(location.search);
-  const profile = ['developer','security','hybrid'].includes(params.get('profile')) ? params.get('profile') : 'developer';
+  const profile = ['developer','security','hybrid','infrastructure'].includes(params.get('profile')) ? params.get('profile') : 'developer';
   const lang = params.get('lang') === 'en' ? 'en' : 'fa';
   const sourceNames = ['resumes','seo','profile','projects','experience','security','skills','education','other','portfolio.en'];
   const loaded = await Promise.all(sourceNames.map(async name => {
@@ -88,10 +88,12 @@
         ? ['web-security','data-infrastructure']
         : ['web-security','wordpress-engineering','web-development','data-infrastructure'];
     const knownSkillIds = ['web-security','wordpress-engineering','web-development','data-infrastructure'];
-    result.skills = sourceSkills.filter(item => allowedSkills.includes(item.id) || !knownSkillIds.includes(item.id)).map(item => ({
-      name: fa ? item.category : (item.category_en || englishSkillLabels.get(item.id) || item.category),
-      values: (item.items || []).join(' · ')
-    }));
+    if (profileKey !== 'infrastructure') {
+      result.skills = sourceSkills.filter(item => allowedSkills.includes(item.id) || !knownSkillIds.includes(item.id)).map(item => ({
+        name: fa ? item.category : (item.category_en || englishSkillLabels.get(item.id) || item.category),
+        values: (item.items || []).join(' · ')
+      }));
+    }
 
     const educationEn = translatedPortfolio.education || {};
     const education = source.education || {};
@@ -212,7 +214,7 @@
         <aside class="cv-rail">
           ${section(labels.focus, `<p>${esc(d.subtitle)}</p>`)}
           ${section(labels.highlights, list(d.highlights))}
-          ${section(labels.skills, skills)}
+          ${profile === 'infrastructure' ? '' : section(labels.skills, skills)}
           ${section(labels.education, `<article class="entry compact-entry"><h3>${esc(d.education)}</h3><p>${esc(d.institution)}</p><span class="date">${esc(d.period)}</span></article>`)}
           ${section(labels.courses, courses)}
           ${Array.isArray(d.personal_interests) && d.personal_interests.length ? section(labels.personal, list(d.personal_interests), 'personal-interests') : ''}
@@ -220,6 +222,7 @@
         </aside>
         <main class="cv-main">
           ${section(labels.summary, `<p class="summary-text">${esc(d.summary)}</p>`)}
+          ${profile === 'infrastructure' ? section(labels.skills, skills) : ''}
           ${section(labels.experience, experience)}
           ${section(labels.projects, projects)}
           ${d.findings?.length ? section(labels.findings, findings) : ''}

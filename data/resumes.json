@@ -772,5 +772,119 @@
     "github": "https://github.com/faroughalvandi",
     "sourceProfile": "data/profile.json",
     "extrasShape": "Objects with sourceId + text; linked entries mirror data/other.json."
+  },
+  "infrastructure": {
+    "fa": {
+      "title": "کارشناس پشتیبانی فناوری اطلاعات و زیرساخت شبکه",
+      "label": "پشتیبانی IT و زیرساخت شبکه",
+      "subtitle": "IT Support · Help Desk · Active & Passive Networking",
+      "summary": "دارای تجربه اجرایی در راه‌اندازی پرینتر و شبکه در سه سازمان کوچک، در کنار آشنایی با مبانی پشتیبانی فناوری اطلاعات، سیستم‌عامل‌ها، سخت‌افزار و مفاهیم شبکه. علاقه‌مند به عیب‌یابی، پشتیبانی کاربران و توسعه مهارت‌های عملی در حوزه IT Support و زیرساخت شبکه؛ با روحیه مسئولیت‌پذیر و پیگیر.",
+      "highlights": [
+        "پشتیبانی اولیه سیستم‌های کامپیوتری و نرم‌افزارها",
+        "مبانی شبکه، آدرس‌دهی IP و Subnetting",
+        "آشنایی با Routing، Switching و تجهیزات شبکه",
+        "مبانی کابل‌کشی ساخت‌یافته و اجزای زیرساخت پسیو"
+      ],
+      "experience": [
+        {
+          "role": "راه‌اندازی و پشتیبانی پرینتر و شبکه",
+          "company": "فعالیت اجرایی در سه سازمان کوچک",
+          "date": "",
+          "bullets": [
+            "راه‌اندازی، نصب و آماده‌سازی پرینترها برای استفاده کاربران.",
+            "اتصال و پیکربندی پرینترها در بستر شبکه و بررسی دسترسی کاربران.",
+            "راه‌اندازی و تنظیم ارتباط شبکه در محیط‌های کاری کوچک و عیب‌یابی مشکلات اولیه اتصال."
+          ]
+        }
+      ],
+      "projects": [],
+      "findings": [],
+      "skills": [
+        {
+          "name": "پشتیبانی فناوری اطلاعات و Help Desk",
+          "values": "Windows · نصب و راه‌اندازی سیستم‌عامل · نصب نرم‌افزار · عیب‌یابی اولیه سخت‌افزار و نرم‌افزار · پشتیبانی کاربران"
+        },
+        {
+          "name": "شبکه‌های اکتیو (Active Networking)",
+          "values": "TCP/IP · IPv4 · Subnetting · LAN · WAN · DNS · DHCP · NAT · Routing · Switching · Router · Switch · مبانی MikroTik"
+        },
+        {
+          "name": "شبکه‌های پسیو (Passive Networking)",
+          "values": "Ethernet Cabling · کابل شبکه · RJ45 · Patch Panel · Keystone · Rack · ساختار کابل‌کشی شبکه"
+        },
+        {
+          "name": "سیستم‌عامل و سرور",
+          "values": "Windows · Linux CLI · مبانی Windows Server · مدیریت کاربران و سطوح دسترسی"
+        },
+        {
+          "name": "مهارت‌های تکمیلی",
+          "values": "Python · JavaScript · PHP · Web Technologies · آشنایی با مفاهیم امنیت برنامه‌های تحت وب"
+        }
+      ],
+      "education": "تحصیلات دانشگاهی در مهندسی کامپیوتر، گرایش نرم‌افزار",
+      "institution": "دانشگاه خلیج فارس · بوشهر",
+      "period": "مهر ۱۳۹۳ تا دی ۱۳۹۸",
+      "courses": [],
+      "extras": [
+        "آمادگی برای یادگیری عملی و فعالیت در موقعیت کارآموزی یا سطح مقدماتی."
+      ],
+      "personal_interests": []
+    },
+    "en": {
+      "title": "IT Support & Network Infrastructure Specialist",
+      "label": "IT Support & Network Infrastructure",
+      "subtitle": "IT Support · Help Desk · Active & Passive Networking",
+      "summary": "IT support candidate with practical experience setting up printers and network connectivity across three small organizations, alongside familiarity with IT support, operating-system, hardware, and networking fundamentals. Interested in troubleshooting, user support, and further developing hands-on skills in IT support and network infrastructure.",
+      "highlights": [
+        "Basic computer and software support",
+        "Networking fundamentals, IP addressing and subnetting",
+        "Familiarity with routing, switching and network equipment",
+        "Fundamentals of structured cabling and passive infrastructure"
+      ],
+      "experience": [
+        {
+          "role": "Printer Setup & Network Support",
+          "company": "Practical work across three small organizations",
+          "date": "",
+          "bullets": [
+            "Installed and prepared printers for end-user operation.",
+            "Connected and configured network printers and checked user access.",
+            "Set up basic network connectivity in small office environments and troubleshot initial connection issues."
+          ]
+        }
+      ],
+      "projects": [],
+      "findings": [],
+      "skills": [
+        {
+          "name": "IT Support & Help Desk",
+          "values": "Windows · OS Installation · Software Installation · Basic Hardware and Software Troubleshooting · User Support"
+        },
+        {
+          "name": "Active Networking",
+          "values": "TCP/IP · IPv4 · Subnetting · LAN · WAN · DNS · DHCP · NAT · Routing · Switching · Routers · Switches · MikroTik Fundamentals"
+        },
+        {
+          "name": "Passive Networking",
+          "values": "Ethernet Cabling · Network Cables · RJ45 · Patch Panels · Keystone Jacks · Racks · Structured Cabling"
+        },
+        {
+          "name": "Operating Systems & Servers",
+          "values": "Windows · Linux CLI · Windows Server Fundamentals · User and Permission Management"
+        },
+        {
+          "name": "Additional Technical Skills",
+          "values": "Python · JavaScript · PHP · Web Technologies · Web Application Security Awareness"
+        }
+      ],
+      "education": "University studies in Computer Engineering, Software Engineering",
+      "institution": "Persian Gulf University · Bushehr, Iran",
+      "period": "Oct 2014 – Jan 2020",
+      "courses": [],
+      "extras": [
+        "Open to hands-on learning and internship or entry-level opportunities."
+      ],
+      "personal_interests": []
+    }
   }
 }
